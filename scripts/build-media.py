@@ -1,9 +1,9 @@
 # full/ (960px loop, copy), small/ (480px loop, all frames), still/ (first frame), made from the lossless frames
-# usage: python3 build-media.py <loops folder> <frames folder> [workers]     FORCE=1 rebuilds everything
+# usage: python3 build-media.py <loops folder> <frames folder> [workers]     FORCE=1 rebuilds everything, MEDIA=<folder> sets the output
 import sys,os,shutil,glob,subprocess,tempfile
 from concurrent.futures import ProcessPoolExecutor
 from PIL import Image
-O=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','media')
+O=os.environ.get('MEDIA') or os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','media')
 def one(a):
     p,fr=a; n=os.path.basename(p)[:-5]; dst=f'{O}/small/{n}.webp'
     if not os.environ.get('FORCE') and os.path.exists(dst) and os.path.getmtime(dst)>=os.path.getmtime(p): return n,'skip'

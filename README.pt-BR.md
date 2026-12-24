@@ -6,7 +6,9 @@ Animações 3D de exercícios em loop, gratuitas e com dados organizados: 186 ex
 
 ![Rosca inclinada com halteres, puxada na polia e flexão](preview.png)
 
-> **Em construção.** Os dados e as funções já podem ser usados. As animações ainda estão sendo renderizadas e revisadas, então **ainda não dá para baixá-las**. O pacote não está no npm: instale pelo GitHub, como mostrado abaixo.
+**[Ver as animações](https://murillowelsi.github.io/openreps/)**
+
+> **Em construção.** Os dados cobrem os 186 exercícios. **37 animações estão prontas**; as outras estão sendo renderizadas e revisadas. O arquivo [media.json](https://murillowelsi.github.io/openreps/media.json) lista os ids que já têm animação. O pacote não está no npm: instale pelo GitHub, como mostrado abaixo.
 
 - [O que vem na biblioteca](#o-que-vem-na-biblioteca)
 - [Instalação](#instalação)
@@ -25,7 +27,7 @@ Animações 3D de exercícios em loop, gratuitas e com dados organizados: 186 ex
 |---|---|
 | Dados de 186 exercícios: nomes, músculos, equipamento, nível e instruções | Pronto |
 | Funções em JavaScript, com tipos para TypeScript e sem dependências | Pronto |
-| Animações em loop (WebP) e imagens paradas (PNG) | Renderizando |
+| Animações em loop (WebP) e imagens paradas (PNG) | 37 de 186 prontas |
 
 Veja em [EXERCISES.md](EXERCISES.md) todos os exercícios e o `id` de cada um.
 
@@ -116,11 +118,21 @@ searchExercises('', { muscle: 'glutes' })
 
 ## Como mostrar as animações
 
-O pacote não inclui as animações, para a instalação ficar leve. Você hospeda a pasta de mídia e informa o endereço ao OpenReps.
+O pacote não inclui as animações, para a instalação ficar leve. Para testar agora, use o nosso endereço como `baseUrl`:
 
-> A mídia ainda não foi publicada. Esta parte mostra como vai funcionar, para você já preparar o código.
+```js
+getMediaUrl('barbell-squat', { baseUrl: 'https://murillowelsi.github.io/openreps/media', size: 'small' })
+```
 
-**1. Hospede a pasta.** Serve qualquer hospedagem de arquivos: a pasta `public/` do seu site, um bucket ou uma CDN. Mantenha esta estrutura:
+Ele roda no GitHub Pages, que tem limite de tráfego e não garante estar sempre no ar. Em um produto de verdade, hospede os arquivos você mesmo.
+
+**1. Hospede a pasta.** Baixe as animações. Elas ficam em uma branch separada, a `gh-pages`:
+
+```bash
+git clone --depth 1 --branch gh-pages https://github.com/murillowelsi/openreps.git openreps-media
+```
+
+Copie a pasta `media` para qualquer hospedagem de arquivos: a pasta `public/` do seu site, um bucket ou uma CDN. Renomeie para `openreps` e mantenha esta estrutura:
 
 ```
 openreps/
@@ -300,7 +312,7 @@ Devolve o endereço de um arquivo. `baseUrl` é obrigatório. `size` pode ser `f
 
 **`Unknown exercise`.** Confira o `id` em [EXERCISES.md](EXERCISES.md).
 
-**A imagem não carrega.** Abra no navegador o endereço que o `getMediaUrl` devolve. Se der erro 404, confira se `baseUrl` aponta para a pasta que contém `full`, `small` e `still`.
+**A imagem não carrega.** Confira se o `id` está no [media.json](https://murillowelsi.github.io/openreps/media.json), porque algumas animações ainda não estão prontas. Depois, abra no navegador o endereço que o `getMediaUrl` devolve. Se der erro 404, confira se `baseUrl` aponta para a pasta que contém `full`, `small` e `still`.
 
 ## Como contribuir
 

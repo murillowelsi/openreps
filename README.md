@@ -6,7 +6,9 @@ Free looping 3D exercise animations with structured data: 186 exercises, names i
 
 ![Incline dumbbell curl, lat pulldown and push-up](preview.png)
 
-> **Work in progress.** The data and the helper functions are ready to use. The animations are still being rendered and checked, so they are **not available to download yet**. The package is not on npm: install it from GitHub, as shown below.
+**[See the animations](https://murillowelsi.github.io/openreps/)**
+
+> **Work in progress.** The data covers all 186 exercises. **37 animations are ready**; the rest are being rendered and checked. [media.json](https://murillowelsi.github.io/openreps/media.json) lists the ids that have an animation. The package is not on npm: install it from GitHub, as shown below.
 
 - [What you get](#what-you-get)
 - [Install](#install)
@@ -25,7 +27,7 @@ Free looping 3D exercise animations with structured data: 186 exercises, names i
 |---|---|
 | Data for 186 exercises: names, muscles, equipment, level, instructions | Ready |
 | JavaScript helpers with TypeScript types and no dependencies | Ready |
-| Looping animations (WebP) and still images (PNG) | Rendering |
+| Looping animations (WebP) and still images (PNG) | 37 of 186 ready |
 
 See [EXERCISES.md](EXERCISES.md) for every exercise and its `id`.
 
@@ -116,11 +118,21 @@ searchExercises('', { muscle: 'glutes' })
 
 ## Showing the animations
 
-The package does not contain the animations, which keeps the install small. You put the media folder on your own host and tell OpenReps its address.
+The package does not contain the animations, which keeps the install small. To try them right away, use our address as `baseUrl`:
 
-> The media is not published yet. This section shows how it will work, so you can prepare your code.
+```js
+getMediaUrl('barbell-squat', { baseUrl: 'https://murillowelsi.github.io/openreps/media', size: 'small' })
+```
 
-**1. Host the folder.** Use any static host: your site's `public/` folder, a storage bucket or a CDN. Keep this structure:
+It runs on GitHub Pages, which has a traffic limit and no uptime guarantee. For a live product, host the files yourself.
+
+**1. Host the folder.** Download the animations. They are in their own branch, `gh-pages`:
+
+```bash
+git clone --depth 1 --branch gh-pages https://github.com/murillowelsi/openreps.git openreps-media
+```
+
+Copy its `media` folder to any static host: your site's `public/` folder, a storage bucket or a CDN. Rename it to `openreps` and keep this structure:
 
 ```
 openreps/
@@ -298,7 +310,7 @@ Returns the address of a file. `baseUrl` is required. `size` is `full` (default)
 
 **`Unknown exercise`.** Check the `id` in [EXERCISES.md](EXERCISES.md).
 
-**The image does not load.** Open the address from `getMediaUrl` in your browser. If it gives a 404 error, check that `baseUrl` points to the folder that contains `full`, `small` and `still`.
+**The image does not load.** Check that the `id` is in [media.json](https://murillowelsi.github.io/openreps/media.json), because some animations are not ready yet. Then open the address from `getMediaUrl` in your browser. If it gives a 404 error, check that `baseUrl` points to the folder that contains `full`, `small` and `still`.
 
 ## Contributing
 
