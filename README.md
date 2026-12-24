@@ -8,7 +8,7 @@ Free looping 3D exercise animations with structured data: 186 exercises, names i
 
 **[See the animations](https://murillowelsi.github.io/openreps/)**
 
-> **Work in progress.** The data covers all 186 exercises. **37 animations are ready**; the rest are being rendered and checked. [media.json](https://murillowelsi.github.io/openreps/media.json) lists the ids that have an animation. The package is not on npm: install it from GitHub, as shown below.
+> **All 186 exercises have an animation.** [media.json](https://murillowelsi.github.io/openreps/media.json) lists their ids. The package is not on npm: install it from GitHub, as shown below.
 
 - [What you get](#what-you-get)
 - [Install](#install)
@@ -27,7 +27,7 @@ Free looping 3D exercise animations with structured data: 186 exercises, names i
 |---|---|
 | Data for 186 exercises: names, muscles, equipment, level, instructions | Ready |
 | JavaScript helpers with TypeScript types and no dependencies | Ready |
-| Looping animations (WebP) and still images (PNG) | 37 of 186 ready |
+| Looping animations (WebP) and still images (PNG) | Ready, all 186 |
 
 See [EXERCISES.md](EXERCISES.md) for every exercise and its `id`.
 
@@ -310,7 +310,7 @@ Returns the address of a file. `baseUrl` is required. `size` is `full` (default)
 
 **`Unknown exercise`.** Check the `id` in [EXERCISES.md](EXERCISES.md).
 
-**The image does not load.** Check that the `id` is in [media.json](https://murillowelsi.github.io/openreps/media.json), because some animations are not ready yet. Then open the address from `getMediaUrl` in your browser. If it gives a 404 error, check that `baseUrl` points to the folder that contains `full`, `small` and `still`.
+**The image does not load.** Check that the `id` is in [media.json](https://murillowelsi.github.io/openreps/media.json). Then open the address from `getMediaUrl` in your browser. If it gives a 404 error, check that `baseUrl` points to the folder that contains `full`, `small` and `still`.
 
 ## Contributing
 
