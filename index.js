@@ -1,7 +1,8 @@
 import { exercises } from './data.js'
 import { figures } from './figures.js'
+import { activation } from './activation.js'
 
-export { exercises, figures }
+export { exercises, figures, activation }
 
 const byId = new Map(exercises.map((e) => [e.id, e]))
 const plain = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()

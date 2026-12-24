@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { exercises, getExercise, searchExercises, getMediaUrl, figures, highlightMatrix } from 'openreps'
+import { exercises, getExercise, searchExercises, getMediaUrl, figures, highlightMatrix, activation } from 'openreps'
 
 test('data is complete and matches the JSON', () => {
   assert.deepEqual(exercises, JSON.parse(readFileSync(new URL('../exercises.json', import.meta.url))))
@@ -40,4 +40,17 @@ test('highlight matrix turns the red into the chosen color and keeps grey', () =
   assert.deepEqual(run(m, [0xc0, 0x30, 0x2a]), [0x4b, 0xa9, 0xff])
   assert.deepEqual(run(m, [120, 120, 120]), [120, 120, 120])
   assert.throws(() => highlightMatrix('red'), /Use a color/)
+})
+
+test('activation data', () => {
+  assert.ok(Object.keys(activation).length)
+  for (const [id, a] of Object.entries(activation)) {
+    assert.ok(getExercise(id), id)
+    assert.ok(a.load > 0 && a.muscles.length, id)
+    for (const m of a.muscles) {
+      assert.ok(m.name.en && m.name.pt && m.fibers.length, id)
+      assert.equal(m.peak, Math.max(...m.curve))
+      for (const c of [m.curve, ...m.fibers]) assert.ok(c.length === 11 && c.every((v) => v >= 0 && v <= 100), `${id} ${m.name.en}`)
+    }
+  }
 })

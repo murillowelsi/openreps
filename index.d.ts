@@ -16,7 +16,25 @@ export interface Exercise {
 export type MediaSize = 'full' | 'small' | 'still'
 /** classic: every exercise. male and female: the newer figures, for the ids in `figures`. */
 export type Figure = 'classic' | 'male' | 'female'
+export interface MuscleActivation {
+  name: { en: string; pt: string }
+  /** the matching value of primaryMuscles, or null when there is none */
+  group: string | null
+  /** highest value of `curve` */
+  peak: number
+  /** % of the muscle's maximum at 11 moments, from the start to the end of the effort */
+  curve: number[]
+  /** the same 11 moments for each fiber bundle, from one edge of the muscle to the other */
+  fibers: number[][]
+}
+/** Model estimate, not a measurement. `load` is in kg, both hands together. */
+export interface Activation {
+  load: number
+  muscles: MuscleActivation[]
+}
 export const exercises: Exercise[]
+/** estimated effort of each muscle, by exercise id. Only some exercises have it. */
+export const activation: Record<string, Activation | undefined>
 /** ids that have each newer figure */
 export const figures: Record<'male' | 'female', string[]>
 export function getExercise(id: string): Exercise | undefined
