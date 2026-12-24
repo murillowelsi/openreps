@@ -23,15 +23,13 @@ export function searchExercises(query = '', { muscle, equipment } = {}) {
 
 const EXT = { full: 'webp', small: 'webp', still: 'png' }
 
-export function getMediaUrl(id, { baseUrl, size = 'full', figure = 'classic' } = {}) {
+export function getMediaUrl(id, { baseUrl, size = 'full', figure = 'male' } = {}) {
   if (!byId.has(id)) throw new Error(`Unknown exercise: ${id}`)
   if (!Object.hasOwn(EXT, size)) throw new Error(`Unknown size: ${size}`)
-  if (figure !== 'classic') {
-    if (!Object.hasOwn(figures, figure)) throw new Error(`Unknown figure: ${figure}`)
-    if (!figures[figure].includes(id)) throw new Error(`No ${figure} figure for: ${id}`)
-  }
+  if (!Object.hasOwn(figures, figure)) throw new Error(`Unknown figure: ${figure}`)
+  if (!figures[figure].includes(id)) throw new Error(`No ${figure} figure for: ${id}`)
   if (!baseUrl) throw new Error('baseUrl is required: the address where the media folder is hosted')
-  return `${baseUrl.replace(/\/+$/, '')}${figure === 'classic' ? '' : `/${figure}`}/${size}/${id}.${EXT[size]}`
+  return `${baseUrl.replace(/\/+$/, '')}/${figure}/${size}/${id}.${EXT[size]}`
 }
 
 const HIGHLIGHT = [0xc0, 0x30, 0x2a]

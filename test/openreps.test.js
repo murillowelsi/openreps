@@ -19,18 +19,19 @@ test('search ignores accents and applies filters', () => {
 })
 test('media urls', () => {
   assert.equal(getExercise('nope'), undefined)
-  assert.equal(getMediaUrl('plank', { baseUrl: 'https://x.test/m/' }), 'https://x.test/m/full/plank.webp')
-  assert.equal(getMediaUrl('plank', { baseUrl: 'https://x.test/m', size: 'still' }), 'https://x.test/m/still/plank.png')
+  assert.equal(getMediaUrl('plank', { baseUrl: 'https://x.test/m/' }), 'https://x.test/m/male/full/plank.webp')
+  assert.equal(getMediaUrl('plank', { baseUrl: 'https://x.test/m', size: 'still' }), 'https://x.test/m/male/still/plank.png')
   assert.throws(() => getMediaUrl('plank'), /baseUrl/)
   assert.throws(() => getMediaUrl('nope', { baseUrl: 'x' }), /Unknown exercise/)
   assert.throws(() => getMediaUrl('plank', { baseUrl: 'x', size: 'toString' }), /Unknown size/)
 })
-test('newer figures', () => {
-  for (const list of Object.values(figures)) for (const id of list) assert.ok(getExercise(id), id)
+test('both figures have every exercise', () => {
+  const ids = exercises.map((e) => e.id).sort()
+  for (const f of ['male', 'female']) assert.deepEqual(figures[f], ids)
   const o = { baseUrl: 'https://x.test/m', size: 'small' }
   assert.equal(getMediaUrl('dips', { ...o, figure: 'female' }), 'https://x.test/m/female/small/dips.webp')
-  assert.equal(getMediaUrl('dips', { ...o, figure: 'classic' }), 'https://x.test/m/small/dips.webp')
-  assert.throws(() => getMediaUrl('plank', { ...o, figure: 'male' }), /No male figure/)
+  assert.equal(getMediaUrl('dips', o), 'https://x.test/m/male/small/dips.webp')
+  assert.throws(() => getMediaUrl('dips', { ...o, figure: 'classic' }), /Unknown figure/)
   assert.throws(() => getMediaUrl('dips', { ...o, figure: 'robot' }), /Unknown figure/)
 })
 test('highlight matrix turns the red into the chosen color and keeps grey', () => {

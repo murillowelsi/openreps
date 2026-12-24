@@ -29,7 +29,7 @@ Animações 3D de exercícios em loop, gratuitas e com dados organizados: 186 ex
 | Dados de 186 exercícios: nomes, músculos, equipamento, nível e instruções | Pronto |
 | Funções em JavaScript, com tipos para TypeScript e sem dependências | Pronto |
 | Animações em loop (WebP) e imagens paradas (PNG) | Pronto, todos os 186 |
-| Bonecos novos, homem e mulher, com cor de destaque que você escolhe | 100 e 106 exercícios até agora |
+| Bonecos homem e mulher, com cor de destaque que você escolhe | Pronto, todos os 186 |
 | Esforço estimado de cada músculo e feixe de fibras | 9 exercícios até agora |
 
 Veja em [EXERCISES.md](EXERCISES.md) todos os exercícios e o `id` de cada um.
@@ -139,11 +139,12 @@ Copie a pasta `media` para qualquer hospedagem de arquivos: a pasta `public/` do
 
 ```
 openreps/
-  full/barbell-squat.webp
-  small/barbell-squat.webp
-  still/barbell-squat.png
-  male/      as mesmas três pastas, boneco novo
-  female/    as mesmas três pastas, boneco novo
+  male/
+    full/barbell-squat.webp
+    small/barbell-squat.webp
+    still/barbell-squat.png
+  female/
+    as mesmas três pastas
 ```
 
 **2. Monte o endereço com `getMediaUrl`:**
@@ -152,7 +153,7 @@ openreps/
 import { getMediaUrl } from 'openreps'
 
 getMediaUrl('barbell-squat', { baseUrl: 'https://your-host.example/openreps', size: 'small' })
-// "https://your-host.example/openreps/small/barbell-squat.webp"
+// "https://your-host.example/openreps/male/small/barbell-squat.webp"
 ```
 
 Se a pasta estiver em `public/openreps` no seu site, use `baseUrl: '/openreps'`.
@@ -169,8 +170,8 @@ Se a pasta estiver em `public/openreps` no seu site, use `baseUrl: '/openreps'`.
 
 ```html
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="/openreps/still/barbell-squat.png">
-  <img src="/openreps/small/barbell-squat.webp" alt="Agachamento com barra" width="480" height="480" loading="lazy">
+  <source media="(prefers-reduced-motion: reduce)" srcset="/openreps/male/still/barbell-squat.png">
+  <img src="/openreps/male/small/barbell-squat.webp" alt="Agachamento com barra" width="480" height="480" loading="lazy">
 </picture>
 ```
 
@@ -178,24 +179,22 @@ O fundo é transparente, então a animação funciona em páginas claras e escur
 
 ## Bonecos e cor do destaque
 
-Há três bonecos:
+Todo exercício tem dois bonecos:
 
-| `figure` | O que é | Exercícios |
-|---|---|---|
-| `classic` (padrão) | O boneco original | Todos os 186 |
-| `male` | Boneco novo, homem | 100 |
-| `female` | Boneco novo, mulher | 106 |
-
-Os novos ficam em `male/` e `female/`, cada um com `full`, `small` e `still`. A lista `figures` diz quais exercícios têm cada um. Este exemplo usa a mulher quando existe e o boneco original nos demais:
+| `figure` | O que é |
+|---|---|
+| `male` (padrão) | Homem |
+| `female` | Mulher |
 
 ```js
-import { figures, getMediaUrl } from 'openreps'
+import { getMediaUrl } from 'openreps'
 
-const figure = figures.female.includes(id) ? 'female' : 'classic'
-getMediaUrl(id, { baseUrl, size: 'small', figure })
+getMediaUrl('dips', { baseUrl, size: 'small', figure: 'female' })
 ```
 
-Nos bonecos novos, os músculos aparecem em vermelho (`#C0302A`) e todo o resto é cinza. Por isso dá para trocar a cor na página, sem baixar outros arquivos:
+> **Mudou na versão 0.2.0.** O boneco original, `classic`, saiu, e com ele as pastas `full`, `small` e `still` que ficavam no início de `media`. Todo endereço agora tem `male` ou `female`. Se você hospeda os arquivos, baixe de novo.
+
+Os músculos aparecem em vermelho (`#C0302A`) e todo o resto é cinza. Por isso dá para trocar a cor na página, sem baixar outros arquivos:
 
 ```js
 import { highlightMatrix } from 'openreps'
@@ -292,15 +291,15 @@ Os valores dos filtros são em inglês. Veja a lista em [Formato dos dados](#for
 
 ### `getMediaUrl(id, { baseUrl, size, figure })`
 
-Devolve o endereço de um arquivo. `baseUrl` é obrigatório. `size` pode ser `full` (padrão), `small` ou `still`. `figure` pode ser `classic` (padrão), `male` ou `female`. Dá erro se o `id`, o `size` ou o `figure` não existir, se o exercício não tiver esse boneco, ou se faltar o `baseUrl`.
+Devolve o endereço de um arquivo. `baseUrl` é obrigatório. `size` pode ser `full` (padrão), `small` ou `still`. `figure` pode ser `male` (padrão) ou `female`. Dá erro se o `id`, o `size` ou o `figure` não existir, se o exercício não tiver esse boneco, ou se faltar o `baseUrl`.
 
 ### `figures`
 
-`{ male: [...], female: [...] }`, com os ids que têm cada boneco novo.
+`{ male: [...], female: [...] }`, com os ids que têm cada boneco. As duas listas têm os 186.
 
 ### `highlightMatrix(color)`
 
-Devolve os 20 valores de um `feColorMatrix` de SVG que troca a cor dos músculos nos bonecos novos. `color` é escrito como `#rrggbb`.
+Devolve os 20 valores de um `feColorMatrix` de SVG que troca a cor dos músculos. `color` é escrito como `#rrggbb`.
 
 ### `activation`
 
@@ -382,7 +381,7 @@ Para gerar o `activation.js` de novo, rode `node scripts/build-activation.js`. O
 
 **`Unknown exercise`.** Confira o `id` em [EXERCISES.md](EXERCISES.md).
 
-**A imagem não carrega.** Confira se o `id` está no [media.json](https://murillowelsi.github.io/openreps/media.json). Depois, abra no navegador o endereço que o `getMediaUrl` devolve. Se der erro 404, confira se `baseUrl` aponta para a pasta que contém `full`, `small` e `still`.
+**A imagem não carrega.** Confira se o `id` está no [media.json](https://murillowelsi.github.io/openreps/media.json). Depois, abra no navegador o endereço que o `getMediaUrl` devolve. Se der erro 404, confira se `baseUrl` aponta para a pasta que contém `male` e `female`.
 
 ## Como contribuir
 
@@ -409,7 +408,7 @@ npm test
 | Código | [MIT](LICENSE) |
 | Animações, imagens e nomes em português | [CC BY 4.0](LICENSE-MEDIA) |
 | Dados em inglês do [free-exercise-db](https://github.com/yuhonas/free-exercise-db) | Domínio público |
-| Corpos dos bonecos novos, feitos a partir dos [Human Base Meshes](https://www.blender.org/download/demo-files/) do Blender Studio | CC0 |
+| Corpos dos bonecos, feitos a partir dos [Human Base Meshes](https://www.blender.org/download/demo-files/) do Blender Studio | CC0 |
 
 Você pode usar as animações de graça, inclusive em produtos comerciais. O crédito precisa ficar visível, por exemplo:
 

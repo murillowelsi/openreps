@@ -29,7 +29,7 @@ Free looping 3D exercise animations with structured data: 186 exercises, names i
 | Data for 186 exercises: names, muscles, equipment, level, instructions | Ready |
 | JavaScript helpers with TypeScript types and no dependencies | Ready |
 | Looping animations (WebP) and still images (PNG) | Ready, all 186 |
-| New male and female figures, with a highlight color you can change | 100 and 106 exercises so far |
+| Male and female figures, with a highlight color you can change | Ready, all 186 |
 | Estimated effort of each muscle and fiber bundle | 9 exercises so far |
 
 See [EXERCISES.md](EXERCISES.md) for every exercise and its `id`.
@@ -139,11 +139,12 @@ Copy its `media` folder to any static host: your site's `public/` folder, a stor
 
 ```
 openreps/
-  full/barbell-squat.webp
-  small/barbell-squat.webp
-  still/barbell-squat.png
-  male/      same three folders, new figure
-  female/    same three folders, new figure
+  male/
+    full/barbell-squat.webp
+    small/barbell-squat.webp
+    still/barbell-squat.png
+  female/
+    same three folders
 ```
 
 **2. Build the address with `getMediaUrl`:**
@@ -152,7 +153,7 @@ openreps/
 import { getMediaUrl } from 'openreps'
 
 getMediaUrl('barbell-squat', { baseUrl: 'https://your-host.example/openreps', size: 'small' })
-// "https://your-host.example/openreps/small/barbell-squat.webp"
+// "https://your-host.example/openreps/male/small/barbell-squat.webp"
 ```
 
 If the folder is in your site's `public/openreps`, use `baseUrl: '/openreps'`.
@@ -169,8 +170,8 @@ If the folder is in your site's `public/openreps`, use `baseUrl: '/openreps'`.
 
 ```html
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="/openreps/still/barbell-squat.png">
-  <img src="/openreps/small/barbell-squat.webp" alt="Barbell squat" width="480" height="480" loading="lazy">
+  <source media="(prefers-reduced-motion: reduce)" srcset="/openreps/male/still/barbell-squat.png">
+  <img src="/openreps/male/small/barbell-squat.webp" alt="Barbell squat" width="480" height="480" loading="lazy">
 </picture>
 ```
 
@@ -178,24 +179,22 @@ The background is transparent, so the animation works on light and dark pages.
 
 ## Figures and highlight color
 
-There are three figures:
+Every exercise has two figures:
 
-| `figure` | What it is | Exercises |
-|---|---|---|
-| `classic` (default) | The original figure | All 186 |
-| `male` | New figure, man | 100 |
-| `female` | New figure, woman | 106 |
-
-The new ones are in `male/` and `female/`, each with `full`, `small` and `still`. The `figures` list says which exercises have each one. This example uses the woman where she exists and the original figure for the rest:
+| `figure` | What it is |
+|---|---|
+| `male` (default) | Man |
+| `female` | Woman |
 
 ```js
-import { figures, getMediaUrl } from 'openreps'
+import { getMediaUrl } from 'openreps'
 
-const figure = figures.female.includes(id) ? 'female' : 'classic'
-getMediaUrl(id, { baseUrl, size: 'small', figure })
+getMediaUrl('dips', { baseUrl, size: 'small', figure: 'female' })
 ```
 
-On the new figures the muscles are red (`#C0302A`) and everything else is grey. That lets you change the color on the page, with no extra files:
+> **Changed in 0.2.0.** The original `classic` figure is gone, and so are its `full`, `small` and `still` folders at the top of `media`. Every address now has `male` or `female` in it. If you host the files yourself, download them again.
+
+The muscles are red (`#C0302A`) and everything else is grey. That lets you change the color on the page, with no extra files:
 
 ```js
 import { highlightMatrix } from 'openreps'
@@ -290,15 +289,15 @@ Returns an array. Every word in `query` must appear in the English name, the Por
 
 ### `getMediaUrl(id, { baseUrl, size, figure })`
 
-Returns the address of a file. `baseUrl` is required. `size` is `full` (default), `small` or `still`. `figure` is `classic` (default), `male` or `female`. It throws an error if the `id`, the `size` or the `figure` does not exist, if the exercise does not have that figure, or if `baseUrl` is missing.
+Returns the address of a file. `baseUrl` is required. `size` is `full` (default), `small` or `still`. `figure` is `male` (default) or `female`. It throws an error if the `id`, the `size` or the `figure` does not exist, if the exercise does not have that figure, or if `baseUrl` is missing.
 
 ### `figures`
 
-`{ male: [...], female: [...] }`, with the ids that have each new figure.
+`{ male: [...], female: [...] }`, with the ids that have each figure. Both lists have all 186.
 
 ### `highlightMatrix(color)`
 
-Returns the 20 values for an SVG `feColorMatrix` that recolors the muscles of the new figures. `color` is written as `#rrggbb`.
+Returns the 20 values for an SVG `feColorMatrix` that recolors the muscles. `color` is written as `#rrggbb`.
 
 ### `activation`
 
@@ -380,7 +379,7 @@ To rebuild `activation.js`, run `node scripts/build-activation.js`. The model an
 
 **`Unknown exercise`.** Check the `id` in [EXERCISES.md](EXERCISES.md).
 
-**The image does not load.** Check that the `id` is in [media.json](https://murillowelsi.github.io/openreps/media.json). Then open the address from `getMediaUrl` in your browser. If it gives a 404 error, check that `baseUrl` points to the folder that contains `full`, `small` and `still`.
+**The image does not load.** Check that the `id` is in [media.json](https://murillowelsi.github.io/openreps/media.json). Then open the address from `getMediaUrl` in your browser. If it gives a 404 error, check that `baseUrl` points to the folder that contains `male` and `female`.
 
 ## Contributing
 
@@ -407,7 +406,7 @@ npm test
 | Code | [MIT](LICENSE) |
 | Animations, images and Portuguese names | [CC BY 4.0](LICENSE-MEDIA) |
 | English data from [free-exercise-db](https://github.com/yuhonas/free-exercise-db) | Public domain |
-| Bodies of the new figures, based on Blender Studio [Human Base Meshes](https://www.blender.org/download/demo-files/) | CC0 |
+| Bodies of the figures, based on Blender Studio [Human Base Meshes](https://www.blender.org/download/demo-files/) | CC0 |
 
 You can use the animations for free, including in commercial products. You must show credit where people can see it, for example:
 
