@@ -5,7 +5,7 @@ import { exercises, getExercise, searchExercises, getMediaUrl } from 'openreps'
 
 test('data is complete and matches the JSON', () => {
   assert.deepEqual(exercises, JSON.parse(readFileSync(new URL('../exercises.json', import.meta.url))))
-  assert.equal(new Set(exercises.map((e) => e.id)).size, 173)
+  assert.equal(new Set(exercises.map((e) => e.id)).size, 177)
   for (const e of exercises) {
     assert.match(e.id, /^[a-z0-9-]+$/)
     assert.ok(e.name.en && e.name.pt && e.primaryMuscles.length && e.instructions.en.length, e.id)

@@ -4,7 +4,9 @@ import json,sys,os
 H=os.path.dirname(os.path.abspath(__file__)); X={x['id']:x for x in json.load(open(sys.argv[1]))}
 R={v[:-5]:k for k,v in json.load(open(sys.argv[2])).items()}; S=open(sys.argv[3]).read().split(); N=open(H+'/nomes-pt.txt').read().splitlines()
 assert len(S)==len(N)==len(set(S))==len(set(N)),(len(S),len(N),len(set(N)))
-own={'lying-leg-raise':dict(name='Lying Leg Raise',category='strength',equipment='body only',level='beginner',mechanic='isolation',force='pull',primaryMuscles=['abdominals'],secondaryMuscles=[],
+own={'two-hand-kettlebell-swing':dict(name='Kettlebell Swing',category='strength',equipment='kettlebells',level='intermediate',mechanic='compound',force='pull',primaryMuscles=['hamstrings'],secondaryMuscles=['glutes','lower back','shoulders'],
+ instructions=['Stand with your feet a little wider than your shoulders and hold the kettlebell with both hands.','Push your hips back and let the kettlebell swing between your legs, keeping your back straight.','Drive your hips forward to swing the kettlebell up to chest height with relaxed arms.','Let it fall back between your legs as you hinge at the hips again, and repeat.']),
+ 'lying-leg-raise':dict(name='Lying Leg Raise',category='strength',equipment='body only',level='beginner',mechanic='isolation',force='pull',primaryMuscles=['abdominals'],secondaryMuscles=[],
  instructions=['Lie on your back on a mat with your legs straight and your arms at your sides.','Keeping your lower back pressed into the mat, raise your legs until they point at the ceiling.','Lower them slowly, stopping before your lower back lifts, and repeat.'])}
 out=[]
 for s,n in zip(S,N):
