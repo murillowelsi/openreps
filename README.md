@@ -30,6 +30,7 @@ Free looping 3D exercise animations with structured data: 186 exercises, names i
 | JavaScript helpers with TypeScript types and no dependencies | Ready |
 | Looping animations (WebP) and still images (PNG) | Ready, all 186 |
 | New male and female figures, with a highlight color you can change | 100 and 106 exercises so far |
+| Estimated effort of each muscle and fiber bundle | 9 exercises so far |
 
 See [EXERCISES.md](EXERCISES.md) for every exercise and its `id`.
 
@@ -298,6 +299,29 @@ Returns the address of a file. `baseUrl` is required. `size` is `full` (default)
 ### `highlightMatrix(color)`
 
 Returns the 20 values for an SVG `feColorMatrix` that recolors the muscles of the new figures. `color` is written as `#rrggbb`.
+
+### `activation`
+
+Estimated effort of each muscle, by exercise `id`. Exercises without an estimate are not in the object.
+
+```js
+import { activation } from 'openreps'
+
+const { load, muscles } = activation['cable-upright-row']
+console.log(load, muscles[0].name.en, muscles[0].peak, muscles[0].curve)
+```
+
+| Field | Meaning |
+|---|---|
+| `load` | Load used in the estimate, in kg, both hands together |
+| `muscles` | Muscles that reach at least 5%, from the highest `peak` to the lowest |
+| `group` | The matching value of `primaryMuscles`, or `null` |
+| `curve` | % of the muscle's maximum at 11 moments, from the start to the end of the effort |
+| `fibers` | The same 11 moments for each fiber bundle, from one edge of the muscle to the other |
+
+The numbers come from a biomechanical model of the shoulder and arm, not from electrodes. The model finds the lowest effort that holds the load in each position. It ignores speed and the extra effort that keeps the joint stable, so real values can be higher. Use them to compare muscles in one exercise, not as medical or training advice.
+
+To rebuild `activation.js`, run `node scripts/build-activation.js`. The model and the movements are in `scripts/activation`.
 
 ## Data format
 

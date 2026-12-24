@@ -30,6 +30,7 @@ Animações 3D de exercícios em loop, gratuitas e com dados organizados: 186 ex
 | Funções em JavaScript, com tipos para TypeScript e sem dependências | Pronto |
 | Animações em loop (WebP) e imagens paradas (PNG) | Pronto, todos os 186 |
 | Bonecos novos, homem e mulher, com cor de destaque que você escolhe | 100 e 106 exercícios até agora |
+| Esforço estimado de cada músculo e feixe de fibras | 9 exercícios até agora |
 
 Veja em [EXERCISES.md](EXERCISES.md) todos os exercícios e o `id` de cada um.
 
@@ -300,6 +301,29 @@ Devolve o endereço de um arquivo. `baseUrl` é obrigatório. `size` pode ser `f
 ### `highlightMatrix(color)`
 
 Devolve os 20 valores de um `feColorMatrix` de SVG que troca a cor dos músculos nos bonecos novos. `color` é escrito como `#rrggbb`.
+
+### `activation`
+
+Esforço estimado de cada músculo, pelo `id` do exercício. Exercícios sem estimativa não aparecem no objeto.
+
+```js
+import { activation } from 'openreps'
+
+const { load, muscles } = activation['cable-upright-row']
+console.log(load, muscles[0].name.pt, muscles[0].peak, muscles[0].curve)
+```
+
+| Campo | Significado |
+|---|---|
+| `load` | Carga usada na estimativa, em kg, somando as duas mãos |
+| `muscles` | Músculos que chegam a pelo menos 5%, do maior `peak` para o menor |
+| `group` | O valor correspondente em `primaryMuscles`, ou `null` |
+| `curve` | % do máximo do músculo em 11 momentos, do início ao fim do esforço |
+| `fibers` | Os mesmos 11 momentos para cada feixe de fibras, de uma borda do músculo à outra |
+
+Os números vêm de um modelo biomecânico do ombro e do braço, não de eletrodos. O modelo encontra o menor esforço que sustenta a carga em cada posição. Ele ignora a velocidade e o esforço extra que mantém a articulação estável, então os valores reais podem ser maiores. Use para comparar músculos dentro de um exercício, não como orientação médica ou de treino.
+
+Para gerar o `activation.js` de novo, rode `node scripts/build-activation.js`. O modelo e os movimentos ficam em `scripts/activation`.
 
 ## Formato dos dados
 
