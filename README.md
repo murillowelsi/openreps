@@ -14,6 +14,7 @@ Free looping 3D exercise animations with structured data: 186 exercises, names i
 - [Install](#install)
 - [Quick start](#quick-start)
 - [Showing the animations](#showing-the-animations)
+- [Figures and highlight color](#figures-and-highlight-color)
 - [Framework examples](#framework-examples)
 - [API](#api)
 - [Data format](#data-format)
@@ -28,6 +29,7 @@ Free looping 3D exercise animations with structured data: 186 exercises, names i
 | Data for 186 exercises: names, muscles, equipment, level, instructions | Ready |
 | JavaScript helpers with TypeScript types and no dependencies | Ready |
 | Looping animations (WebP) and still images (PNG) | Ready, all 186 |
+| New male and female figures, with a highlight color you can change | 100 and 106 exercises so far |
 
 See [EXERCISES.md](EXERCISES.md) for every exercise and its `id`.
 
@@ -139,6 +141,8 @@ openreps/
   full/barbell-squat.webp
   small/barbell-squat.webp
   still/barbell-squat.png
+  male/      same three folders, new figure
+  female/    same three folders, new figure
 ```
 
 **2. Build the address with `getMediaUrl`:**
@@ -170,6 +174,40 @@ If the folder is in your site's `public/openreps`, use `baseUrl: '/openreps'`.
 ```
 
 The background is transparent, so the animation works on light and dark pages.
+
+## Figures and highlight color
+
+There are three figures:
+
+| `figure` | What it is | Exercises |
+|---|---|---|
+| `classic` (default) | The original figure | All 186 |
+| `male` | New figure, man | 100 |
+| `female` | New figure, woman | 106 |
+
+The new ones are in `male/` and `female/`, each with `full`, `small` and `still`. The `figures` list says which exercises have each one. This example uses the woman where she exists and the original figure for the rest:
+
+```js
+import { figures, getMediaUrl } from 'openreps'
+
+const figure = figures.female.includes(id) ? 'female' : 'classic'
+getMediaUrl(id, { baseUrl, size: 'small', figure })
+```
+
+On the new figures the muscles are red (`#C0302A`) and everything else is grey. That lets you change the color on the page, with no extra files:
+
+```js
+import { highlightMatrix } from 'openreps'
+
+document.querySelector('#highlight feColorMatrix').setAttribute('values', highlightMatrix('#4ba9ff').join(' '))
+```
+
+```html
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="highlight" color-interpolation-filters="sRGB"><feColorMatrix type="matrix"/></filter>
+</svg>
+<img src="/openreps/female/small/dips.webp" alt="Dips" style="filter:url(#highlight)">
+```
 
 ## Framework examples
 
@@ -249,9 +287,17 @@ Returns an array. Every word in `query` must appear in the English name, the Por
 | `muscle` | Exercises with this primary muscle |
 | `equipment` | Exercises with exactly this equipment |
 
-### `getMediaUrl(id, { baseUrl, size })`
+### `getMediaUrl(id, { baseUrl, size, figure })`
 
-Returns the address of a file. `baseUrl` is required. `size` is `full` (default), `small` or `still`. It throws an error if the `id` or the `size` does not exist, or if `baseUrl` is missing.
+Returns the address of a file. `baseUrl` is required. `size` is `full` (default), `small` or `still`. `figure` is `classic` (default), `male` or `female`. It throws an error if the `id`, the `size` or the `figure` does not exist, if the exercise does not have that figure, or if `baseUrl` is missing.
+
+### `figures`
+
+`{ male: [...], female: [...] }`, with the ids that have each new figure.
+
+### `highlightMatrix(color)`
+
+Returns the 20 values for an SVG `feColorMatrix` that recolors the muscles of the new figures. `color` is written as `#rrggbb`.
 
 ## Data format
 
@@ -337,6 +383,7 @@ npm test
 | Code | [MIT](LICENSE) |
 | Animations, images and Portuguese names | [CC BY 4.0](LICENSE-MEDIA) |
 | English data from [free-exercise-db](https://github.com/yuhonas/free-exercise-db) | Public domain |
+| Bodies of the new figures, based on Blender Studio [Human Base Meshes](https://www.blender.org/download/demo-files/) | CC0 |
 
 You can use the animations for free, including in commercial products. You must show credit where people can see it, for example:
 

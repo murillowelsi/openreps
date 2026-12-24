@@ -14,6 +14,7 @@ Animações 3D de exercícios em loop, gratuitas e com dados organizados: 186 ex
 - [Instalação](#instalação)
 - [Primeiros passos](#primeiros-passos)
 - [Como mostrar as animações](#como-mostrar-as-animações)
+- [Bonecos e cor do destaque](#bonecos-e-cor-do-destaque)
 - [Exemplos por framework](#exemplos-por-framework)
 - [Funções](#funções)
 - [Formato dos dados](#formato-dos-dados)
@@ -28,6 +29,7 @@ Animações 3D de exercícios em loop, gratuitas e com dados organizados: 186 ex
 | Dados de 186 exercícios: nomes, músculos, equipamento, nível e instruções | Pronto |
 | Funções em JavaScript, com tipos para TypeScript e sem dependências | Pronto |
 | Animações em loop (WebP) e imagens paradas (PNG) | Pronto, todos os 186 |
+| Bonecos novos, homem e mulher, com cor de destaque que você escolhe | 100 e 106 exercícios até agora |
 
 Veja em [EXERCISES.md](EXERCISES.md) todos os exercícios e o `id` de cada um.
 
@@ -139,6 +141,8 @@ openreps/
   full/barbell-squat.webp
   small/barbell-squat.webp
   still/barbell-squat.png
+  male/      as mesmas três pastas, boneco novo
+  female/    as mesmas três pastas, boneco novo
 ```
 
 **2. Monte o endereço com `getMediaUrl`:**
@@ -170,6 +174,40 @@ Se a pasta estiver em `public/openreps` no seu site, use `baseUrl: '/openreps'`.
 ```
 
 O fundo é transparente, então a animação funciona em páginas claras e escuras.
+
+## Bonecos e cor do destaque
+
+Há três bonecos:
+
+| `figure` | O que é | Exercícios |
+|---|---|---|
+| `classic` (padrão) | O boneco original | Todos os 186 |
+| `male` | Boneco novo, homem | 100 |
+| `female` | Boneco novo, mulher | 106 |
+
+Os novos ficam em `male/` e `female/`, cada um com `full`, `small` e `still`. A lista `figures` diz quais exercícios têm cada um. Este exemplo usa a mulher quando existe e o boneco original nos demais:
+
+```js
+import { figures, getMediaUrl } from 'openreps'
+
+const figure = figures.female.includes(id) ? 'female' : 'classic'
+getMediaUrl(id, { baseUrl, size: 'small', figure })
+```
+
+Nos bonecos novos, os músculos aparecem em vermelho (`#C0302A`) e todo o resto é cinza. Por isso dá para trocar a cor na página, sem baixar outros arquivos:
+
+```js
+import { highlightMatrix } from 'openreps'
+
+document.querySelector('#highlight feColorMatrix').setAttribute('values', highlightMatrix('#4ba9ff').join(' '))
+```
+
+```html
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="highlight" color-interpolation-filters="sRGB"><feColorMatrix type="matrix"/></filter>
+</svg>
+<img src="/openreps/female/small/dips.webp" alt="Paralelas" style="filter:url(#highlight)">
+```
 
 ## Exemplos por framework
 
@@ -251,9 +289,17 @@ Devolve uma lista. Todas as palavras de `query` precisam aparecer no nome em por
 
 Os valores dos filtros são em inglês. Veja a lista em [Formato dos dados](#formato-dos-dados).
 
-### `getMediaUrl(id, { baseUrl, size })`
+### `getMediaUrl(id, { baseUrl, size, figure })`
 
-Devolve o endereço de um arquivo. `baseUrl` é obrigatório. `size` pode ser `full` (padrão), `small` ou `still`. Dá erro se o `id` ou o `size` não existir, ou se faltar o `baseUrl`.
+Devolve o endereço de um arquivo. `baseUrl` é obrigatório. `size` pode ser `full` (padrão), `small` ou `still`. `figure` pode ser `classic` (padrão), `male` ou `female`. Dá erro se o `id`, o `size` ou o `figure` não existir, se o exercício não tiver esse boneco, ou se faltar o `baseUrl`.
+
+### `figures`
+
+`{ male: [...], female: [...] }`, com os ids que têm cada boneco novo.
+
+### `highlightMatrix(color)`
+
+Devolve os 20 valores de um `feColorMatrix` de SVG que troca a cor dos músculos nos bonecos novos. `color` é escrito como `#rrggbb`.
 
 ## Formato dos dados
 
@@ -339,6 +385,7 @@ npm test
 | Código | [MIT](LICENSE) |
 | Animações, imagens e nomes em português | [CC BY 4.0](LICENSE-MEDIA) |
 | Dados em inglês do [free-exercise-db](https://github.com/yuhonas/free-exercise-db) | Domínio público |
+| Corpos dos bonecos novos, feitos a partir dos [Human Base Meshes](https://www.blender.org/download/demo-files/) do Blender Studio | CC0 |
 
 Você pode usar as animações de graça, inclusive em produtos comerciais. O crédito precisa ficar visível, por exemplo:
 
