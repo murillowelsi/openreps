@@ -1,10 +1,10 @@
 # OpenReps
 
-Free looping 3D exercise animations with structured data. Data for 177 exercises, transparent background, names in English and Portuguese.
+Free looping 3D exercise animations with structured data. Data for 186 exercises, transparent background, names in English and Portuguese.
 
 ![Incline dumbbell curl, lat pulldown and push-up](preview.png)
 
-> **Work in progress.** The data for all 177 exercises is here. The animations are being rendered and will be added to `media/` once checked. The npm package is not published yet.
+> **Work in progress.** The data for all 186 exercises is here. The animations are being rendered and will be added to `media/` once checked. The npm package is not published yet.
 
 ## Use
 

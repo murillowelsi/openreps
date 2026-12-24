@@ -4928,5 +4928,241 @@
    ]
   },
   "sourceId": null
+ },
+ {
+  "id": "bird-dog",
+  "name": {
+   "en": "Bird Dog",
+   "pt": "Bird dog"
+  },
+  "category": "strength",
+  "equipment": "body only",
+  "level": "beginner",
+  "mechanic": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "lower back"
+  ],
+  "secondaryMuscles": [
+   "abdominals",
+   "glutes"
+  ],
+  "instructions": {
+   "en": [
+    "Start on your hands and knees, with your hands under your shoulders and your knees under your hips.",
+    "Reach one arm forward and stretch the opposite leg back until both are level with your body.",
+    "Pause without letting your hips tilt, return slowly, and repeat on the other side."
+   ]
+  },
+  "sourceId": null
+ },
+ {
+  "id": "incline-treadmill-walk",
+  "name": {
+   "en": "Incline Treadmill Walk",
+   "pt": "Caminhada na esteira inclinada"
+  },
+  "category": "cardio",
+  "equipment": "machine",
+  "level": "beginner",
+  "mechanic": "compound",
+  "force": null,
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "calves",
+   "hamstrings",
+   "quadriceps"
+  ],
+  "instructions": {
+   "en": [
+    "Set the treadmill to an incline and a pace you can keep without holding the rails.",
+    "Walk tall with a slight forward lean, landing on your heel and pushing off through your toes.",
+    "Swing your arms naturally and keep your steps even."
+   ]
+  },
+  "sourceId": null
+ },
+ {
+  "id": "copenhagen-plank",
+  "name": {
+   "en": "Copenhagen Side Plank",
+   "pt": "Prancha lateral com adução do quadril"
+  },
+  "category": "strength",
+  "equipment": "other",
+  "level": "expert",
+  "mechanic": "compound",
+  "force": "static",
+  "primaryMuscles": [
+   "adductors"
+  ],
+  "secondaryMuscles": [
+   "abdominals",
+   "shoulders"
+  ],
+  "instructions": {
+   "en": [
+    "Lie on your side with your forearm on the floor and your top foot resting on a bench.",
+    "Lift your hips until your body is straight, supported by your forearm and your top leg.",
+    "Raise your bottom leg towards the bench, lower it with control, and repeat before changing sides."
+   ]
+  },
+  "sourceId": null
+ },
+ {
+  "id": "dumbbell-renegade-row",
+  "name": {
+   "en": "Dumbbell Renegade Row",
+   "pt": "Remada renegada com halteres"
+  },
+  "category": "strength",
+  "equipment": "dumbbell",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "force": "pull",
+  "primaryMuscles": [
+   "middle back"
+  ],
+  "secondaryMuscles": [
+   "abdominals",
+   "biceps",
+   "lats"
+  ],
+  "instructions": {
+   "en": [
+    "Get into a push-up position with each hand on a dumbbell and your feet apart.",
+    "Pull one dumbbell to the side of your body, keeping your hips level.",
+    "Lower it with control and repeat with the other arm."
+   ]
+  },
+  "sourceId": null
+ },
+ {
+  "id": "side-to-side-push-up",
+  "name": {
+   "en": "Side-to-Side Push-Up",
+   "pt": "Flexão de lado a lado"
+  },
+  "category": "strength",
+  "equipment": "body only",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "force": "push",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "shoulders",
+   "triceps"
+  ],
+  "instructions": {
+   "en": [
+    "Start in a push-up position with your hands wider than your shoulders.",
+    "Lower your chest towards one hand while the other arm stays straighter.",
+    "Push back up to the middle and repeat towards the other hand."
+   ]
+  },
+  "sourceId": null
+ },
+ {
+  "id": "toe-walk",
+  "name": {
+   "en": "Toe Walk",
+   "pt": "Caminhada na ponta dos pés"
+  },
+  "category": "strength",
+  "equipment": "body only",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "force": null,
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [],
+  "instructions": {
+   "en": [
+    "Stand tall and rise onto the balls of your feet.",
+    "Walk with short steps, keeping your heels high the whole time.",
+    "Keep your ankles steady and do not let them roll outwards."
+   ]
+  },
+  "sourceId": null
+ },
+ {
+  "id": "single-leg-balance",
+  "name": {
+   "en": "Single-Leg Balance",
+   "pt": "Equilíbrio em uma perna"
+  },
+  "category": "strength",
+  "equipment": "body only",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "force": "static",
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [
+   "abdominals",
+   "glutes"
+  ],
+  "instructions": {
+   "en": [
+    "Stand on one leg with a soft knee and lift the other knee to hip height.",
+    "Hold your arms out to the sides and look at a fixed point.",
+    "Hold the position, then change legs."
+   ]
+  },
+  "sourceId": null
+ },
+ {
+  "id": "ankle-circles",
+  "name": {
+   "en": "Ankle Circles",
+   "pt": "Círculos com o tornozelo"
+  },
+  "category": "stretching",
+  "equipment": "body only",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "force": null,
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [],
+  "instructions": {
+   "en": [
+    "Sit on a bench with one leg stretched out in front of you.",
+    "Draw slow, wide circles with your foot, moving only the ankle.",
+    "Repeat in the other direction, then change feet."
+   ]
+  },
+  "sourceId": null
+ },
+ {
+  "id": "ankle-plantar-flexion",
+  "name": {
+   "en": "Ankle Plantar Flexion",
+   "pt": "Flexão plantar do tornozelo"
+  },
+  "category": "strength",
+  "equipment": "body only",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "force": "push",
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [],
+  "instructions": {
+   "en": [
+    "Sit on a bench with one leg stretched out in front of you and your toes pulled towards you.",
+    "Point your foot away from you as far as you can.",
+    "Pull your toes back slowly, repeat, and then change feet."
+   ]
+  },
+  "sourceId": null
  }
 ]

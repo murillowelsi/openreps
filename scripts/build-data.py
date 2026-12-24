@@ -8,6 +8,7 @@ own={'two-hand-kettlebell-swing':dict(name='Kettlebell Swing',category='strength
  instructions=['Stand with your feet a little wider than your shoulders and hold the kettlebell with both hands.','Push your hips back and let the kettlebell swing between your legs, keeping your back straight.','Drive your hips forward to swing the kettlebell up to chest height with relaxed arms.','Let it fall back between your legs as you hinge at the hips again, and repeat.']),
  'lying-leg-raise':dict(name='Lying Leg Raise',category='strength',equipment='body only',level='beginner',mechanic='isolation',force='pull',primaryMuscles=['abdominals'],secondaryMuscles=[],
  instructions=['Lie on your back on a mat with your legs straight and your arms at your sides.','Keeping your lower back pressed into the mat, raise your legs until they point at the ceiling.','Lower them slowly, stopping before your lower back lifts, and repeat.'])}
+own.update(json.load(open(H+'/own.json')))
 out=[]
 for s,n in zip(S,N):
     x=own.get(s) or X[R[s]]
