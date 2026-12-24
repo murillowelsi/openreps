@@ -1,35 +1,335 @@
 # OpenReps
 
-Free looping 3D exercise animations with structured data. Data for 186 exercises, transparent background, names in English and Portuguese.
+English | [Português](README.pt-BR.md)
+
+Free looping 3D exercise animations with structured data: 186 exercises, names in English and Portuguese, transparent background.
 
 ![Incline dumbbell curl, lat pulldown and push-up](preview.png)
 
-> **Work in progress.** The data for all 186 exercises is here. The animations are being rendered and will be added to `media/` once checked. The npm package is not published yet.
+> **Work in progress.** The data and the helper functions are ready to use. The animations are still being rendered and checked, so they are **not available to download yet**. The package is not on npm: install it from GitHub, as shown below.
 
-## Use
+- [What you get](#what-you-get)
+- [Install](#install)
+- [Quick start](#quick-start)
+- [Showing the animations](#showing-the-animations)
+- [Framework examples](#framework-examples)
+- [API](#api)
+- [Data format](#data-format)
+- [Troubleshooting](#troubleshooting)
+- [Contributing](#contributing)
+- [Licence and credit](#licence-and-credit)
 
-```js
-import { getExercise, searchExercises, getMediaUrl } from 'openreps'
+## What you get
 
-getExercise('barbell-squat').name.pt // "Agachamento com barra"
-searchExercises('supino', { equipment: 'dumbbell' })
-getMediaUrl('barbell-squat', { baseUrl: 'https://your-host.example/openreps', size: 'small' })
+| Part | Status |
+|---|---|
+| Data for 186 exercises: names, muscles, equipment, level, instructions | Ready |
+| JavaScript helpers with TypeScript types and no dependencies | Ready |
+| Looping animations (WebP) and still images (PNG) | Rendering |
+
+See [EXERCISES.md](EXERCISES.md) for every exercise and its `id`.
+
+OpenReps is a library, not an online API. There is no key, no account and no request limit.
+
+## Install
+
+### npm, pnpm, yarn or bun
+
+You need Node.js 20 or later and Git.
+
+```bash
+npm install github:murillowelsi/openreps
 ```
 
-The npm package holds only data and helpers. The animations live in `media/`; host that folder and pass its address as `baseUrl`.
+```bash
+pnpm add github:murillowelsi/openreps
+```
 
-| Size | What it is |
+```bash
+yarn add openreps@github:murillowelsi/openreps
+```
+
+Yarn 4 blocks installs from GitHub until you approve the repository. Add this to `.yarnrc.yml` first:
+
+```yaml
+approvedGitRepositories:
+  - "https://github.com/murillowelsi/openreps.git"
+```
+
+```bash
+bun add github:murillowelsi/openreps
+```
+
+To keep your project on one exact version, add a commit from the [history](https://github.com/murillowelsi/openreps/commits/main):
+
+```bash
+npm install github:murillowelsi/openreps#COMMIT
+```
+
+To update later, run the install command again.
+
+### In the browser, without a build step
+
+```html
+<script type="module">
+  import { getExercise } from 'https://cdn.jsdelivr.net/gh/murillowelsi/openreps@main/index.js'
+  console.log(getExercise('push-ups').name.en)
+</script>
+```
+
+For a live site, replace `@main` with `@COMMIT` so the code cannot change under you.
+
+### Only the data, in any language
+
+Everything is in one file, [exercises.json](exercises.json):
+
+```bash
+curl -LO https://raw.githubusercontent.com/murillowelsi/openreps/main/exercises.json
+```
+
+```python
+import json
+
+with open("exercises.json", encoding="utf-8") as f:
+    exercises = json.load(f)
+
+print([e["name"]["en"] for e in exercises if "chest" in e["primaryMuscles"]])
+```
+
+## Quick start
+
+```js
+import { exercises, getExercise, searchExercises } from 'openreps'
+
+exercises.length // 186
+
+const squat = getExercise('barbell-squat')
+squat.name.pt // "Agachamento com barra"
+squat.primaryMuscles // ["quadriceps"]
+squat.instructions.en // array of steps
+
+// Search in English or Portuguese. Accents and capital letters do not matter.
+searchExercises('supino')
+searchExercises('press', { equipment: 'dumbbell' })
+searchExercises('', { muscle: 'glutes' })
+```
+
+## Showing the animations
+
+The package does not contain the animations, which keeps the install small. You put the media folder on your own host and tell OpenReps its address.
+
+> The media is not published yet. This section shows how it will work, so you can prepare your code.
+
+**1. Host the folder.** Use any static host: your site's `public/` folder, a storage bucket or a CDN. Keep this structure:
+
+```
+openreps/
+  full/barbell-squat.webp
+  small/barbell-squat.webp
+  still/barbell-squat.png
+```
+
+**2. Build the address with `getMediaUrl`:**
+
+```js
+import { getMediaUrl } from 'openreps'
+
+getMediaUrl('barbell-squat', { baseUrl: 'https://your-host.example/openreps', size: 'small' })
+// "https://your-host.example/openreps/small/barbell-squat.webp"
+```
+
+If the folder is in your site's `public/openreps`, use `baseUrl: '/openreps'`.
+
+**3. Choose the size:**
+
+| Size | What it is | Use it for |
+|---|---|---|
+| `full` | 960 px looping WebP | Exercise page |
+| `small` | 480 px looping WebP | Lists and phones |
+| `still` | 480 px PNG, first frame | Previews, and people who prefer less motion |
+
+**4. Show it.** A plain image tag is enough; the loop starts by itself. This version shows the still image to people who asked their device for less motion:
+
+```html
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="/openreps/still/barbell-squat.png">
+  <img src="/openreps/small/barbell-squat.webp" alt="Barbell squat" width="480" height="480" loading="lazy">
+</picture>
+```
+
+The background is transparent, so the animation works on light and dark pages.
+
+## Framework examples
+
+### React and Next.js
+
+```jsx
+import { getExercise, getMediaUrl } from 'openreps'
+
+const baseUrl = '/openreps'
+
+export function ExerciseLoop({ id, lang = 'en' }) {
+  const exercise = getExercise(id)
+  if (!exercise) return null
+
+  return (
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcSet={getMediaUrl(id, { baseUrl, size: 'still' })} />
+      <img
+        src={getMediaUrl(id, { baseUrl, size: 'small' })}
+        alt={exercise.name[lang]}
+        width={480}
+        height={480}
+        loading="lazy"
+      />
+    </picture>
+  )
+}
+```
+
+In Next.js, use a plain `<img>` as above. The files are already compressed, so `next/image` has nothing to add.
+
+### Vue
+
+```vue
+<script setup>
+import { getExercise, getMediaUrl } from 'openreps'
+
+const props = defineProps({ id: String })
+const exercise = getExercise(props.id)
+const src = getMediaUrl(props.id, { baseUrl: '/openreps', size: 'small' })
+</script>
+
+<template>
+  <img :src="src" :alt="exercise.name.en" width="480" height="480" loading="lazy" />
+</template>
+```
+
+### CommonJS
+
+OpenReps is an ES module. In a CommonJS file, load it with `import()`:
+
+```js
+async function main() {
+  const { getExercise } = await import('openreps')
+  console.log(getExercise('push-ups').name.en)
+}
+
+main()
+```
+
+## API
+
+### `exercises`
+
+Array with every exercise.
+
+### `getExercise(id)`
+
+Returns the exercise, or `undefined` if the `id` does not exist.
+
+### `searchExercises(query, { muscle, equipment })`
+
+Returns an array. Every word in `query` must appear in the English name, the Portuguese name or the `id`. An empty `query` matches everything.
+
+| Filter | Matches |
 |---|---|
-| `full` | 960 px looping WebP |
-| `small` | 480 px looping WebP, for lists and phones |
-| `still` | 480 px PNG, first frame |
+| `muscle` | Exercises with this primary muscle |
+| `equipment` | Exercises with exactly this equipment |
 
-## Data
+### `getMediaUrl(id, { baseUrl, size })`
 
-Each exercise has `id`, `name` (`en`, `pt`), `category`, `equipment`, `level`, `mechanic`, `force`, `primaryMuscles`, `secondaryMuscles`, `instructions` (`en`) and `sourceId`.
+Returns the address of a file. `baseUrl` is required. `size` is `full` (default), `small` or `still`. It throws an error if the `id` or the `size` does not exist, or if `baseUrl` is missing.
 
-Animations are illustrations, not medical or training advice.
+## Data format
 
-## Licence
+```json
+{
+  "id": "bird-dog",
+  "name": {
+    "en": "Bird Dog",
+    "pt": "Bird dog"
+  },
+  "category": "strength",
+  "equipment": "body only",
+  "level": "beginner",
+  "mechanic": "compound",
+  "force": "static",
+  "primaryMuscles": [
+    "lower back"
+  ],
+  "secondaryMuscles": [
+    "abdominals",
+    "glutes"
+  ],
+  "instructions": {
+    "en": [
+      "Start on your hands and knees, with your hands under your shoulders and your knees under your hips.",
+      "Reach one arm forward and stretch the opposite leg back until both are level with your body.",
+      "Pause without letting your hips tilt, return slowly, and repeat on the other side."
+    ]
+  },
+  "sourceId": null
+}
+```
 
-Code: MIT. Animations and Portuguese names: CC BY 4.0, so visible credit is required ("Exercise animations by OpenReps"). English text: public domain, from [free-exercise-db](https://github.com/yuhonas/free-exercise-db).
+| Field | Values |
+|---|---|
+| `id` | Unique name, also the file name of the animation |
+| `name` | `en` and `pt` |
+| `category` | `cardio`, `plyometrics`, `powerlifting`, `strength`, `stretching` |
+| `equipment` | `barbell`, `body only`, `cable`, `dumbbell`, `e-z curl bar`, `kettlebells`, `machine`, `other` |
+| `level` | `beginner`, `expert`, `intermediate` |
+| `mechanic` | `compound`, `isolation` |
+| `force` | `pull`, `push`, `static`, `null` |
+| `primaryMuscles`, `secondaryMuscles` | `abdominals`, `abductors`, `adductors`, `biceps`, `calves`, `chest`, `forearms`, `glutes`, `hamstrings`, `lats`, `lower back`, `middle back`, `quadriceps`, `shoulders`, `traps`, `triceps` |
+| `instructions` | `en` only, as a list of steps |
+| `sourceId` | The exercise's id in free-exercise-db, or `null` if the text is our own |
+
+## Troubleshooting
+
+**`npm install openreps` says the package was not found.** It is not on npm yet. Use `npm install github:murillowelsi/openreps`.
+
+**Yarn says the request "has been blocked".** Approve the repository in `.yarnrc.yml`. See [Install](#install).
+
+**`require() of ES Module ... not supported`.** Your Node.js version cannot load an ES module with `require`. See [CommonJS](#commonjs).
+
+**`baseUrl is required`.** Pass the address where you host the media folder to `getMediaUrl`.
+
+**`Unknown exercise`.** Check the `id` in [EXERCISES.md](EXERCISES.md).
+
+**The image does not load.** Open the address from `getMediaUrl` in your browser. If it gives a 404 error, check that `baseUrl` points to the folder that contains `full`, `small` and `still`.
+
+## Contributing
+
+Found a wrong movement, name or instruction? [Open an issue](https://github.com/murillowelsi/openreps/issues) with the exercise `id`.
+
+To run the tests:
+
+```bash
+git clone https://github.com/murillowelsi/openreps.git
+```
+
+```bash
+cd openreps
+```
+
+```bash
+npm test
+```
+
+## Licence and credit
+
+| Part | Licence |
+|---|---|
+| Code | [MIT](LICENSE) |
+| Animations, images and Portuguese names | [CC BY 4.0](LICENSE-MEDIA) |
+| English data from [free-exercise-db](https://github.com/yuhonas/free-exercise-db) | Public domain |
+
+You can use the animations for free, including in commercial products. You must show credit where people can see it, for example:
+
+```html
+Exercise animations by <a href="https://github.com/murillowelsi/openreps">OpenReps</a> (CC BY 4.0)
+```
+
+The animations are illustrations, not medical or training advice.
