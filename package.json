@@ -1,0 +1,19 @@
+{
+  "name": "openreps",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Free looping 3D exercise animations with structured data, in English and Portuguese",
+  "repository": { "type": "git", "url": "git+https://github.com/murillowelsi/openreps.git" },
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": { "types": "./index.d.ts", "default": "./index.js" },
+    "./exercises.json": "./exercises.json"
+  },
+  "files": ["index.js", "index.d.ts", "data.js", "exercises.json", "LICENSE", "LICENSE-MEDIA"],
+  "sideEffects": false,
+  "scripts": { "test": "node --test" },
+  "keywords": ["exercise", "fitness", "workout", "gym", "animation", "webp", "dataset"],
+  "license": "SEE LICENSE IN LICENSE"
+}
