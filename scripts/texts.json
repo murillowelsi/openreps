@@ -1,0 +1,2048 @@
+{
+ "incline-dumbbell-curl": {
+  "description": {
+   "en": "Curl the dumbbells while leaning back on an incline bench. The arms start behind the body, so the biceps work from a long stretch.",
+   "pt": "Rosca com halteres e as costas apoiadas no banco inclinado. Os braços começam atrás do corpo, então o bíceps trabalha bem alongado."
+  },
+  "stepsPt": [
+   "Sente encostado no banco inclinado, braços soltos para baixo e palmas para a frente.",
+   "Dobre os cotovelos e suba os halteres sem mover a parte de cima dos braços.",
+   "Desça devagar até esticar os braços."
+  ]
+ },
+ "bodyweight-squat": {
+  "description": {
+   "en": "Sit your hips back and down, then stand up again, using only your own weight. Keep your heels on the floor.",
+   "pt": "Leve o quadril para trás e para baixo e volte a ficar em pé, só com o peso do corpo. Mantenha os calcanhares no chão."
+  },
+  "stepsPt": [
+   "Em pé, pés na largura dos ombros.",
+   "Desça levando o quadril para trás, com o peito aberto e os braços à frente para equilibrar.",
+   "Empurre o chão e suba, com os joelhos na direção dos pés."
+  ]
+ },
+ "push-ups": {
+  "description": {
+   "en": "Lower your chest to the floor and push back up with your body in a straight line from head to heels.",
+   "pt": "Desça o peito até perto do chão e empurre de volta, com o corpo reto da cabeça aos calcanhares."
+  },
+  "stepsPt": [
+   "Apoie as mãos no chão, um pouco mais abertas que os ombros, com o corpo em linha reta.",
+   "Desça até o peito quase tocar o chão.",
+   "Empurre o chão até esticar os braços."
+  ]
+ },
+ "glute-bridge": {
+  "description": {
+   "en": "Lie on your back with your knees bent and lift your hips until your body is straight from knees to shoulders.",
+   "pt": "Deite de costas com os joelhos dobrados e suba o quadril até o corpo ficar reto dos joelhos aos ombros."
+  },
+  "stepsPt": [
+   "Deite de costas, joelhos dobrados, pés no chão e braços ao lado do corpo.",
+   "Empurre com os calcanhares e suba o quadril até alinhar ombros, quadril e joelhos.",
+   "Contraia os glúteos por um instante e desça devagar."
+  ]
+ },
+ "single-leg-glute-bridge": {
+  "description": {
+   "en": "A glute bridge with only one foot on the floor. Keep your hips level as you lift.",
+   "pt": "Ponte de glúteos com só um pé no chão. Mantenha o quadril nivelado ao subir."
+  },
+  "stepsPt": [
+   "Deite de costas com um pé no chão e a outra perna elevada.",
+   "Empurre com o calcanhar e suba o quadril, mantendo-o nivelado.",
+   "Desça devagar. Termine a série e troque de perna."
+  ]
+ },
+ "superman": {
+  "description": {
+   "en": "Lie face down and lift your arms, chest and legs off the floor at the same time, then lower them slowly.",
+   "pt": "Deite de barriga para baixo e tire braços, peito e pernas do chão ao mesmo tempo. Depois desça devagar."
+  },
+  "stepsPt": [
+   "Deite de barriga para baixo com os braços esticados à frente.",
+   "Tire um pouco do chão os braços, o peito e as pernas ao mesmo tempo.",
+   "Segure dois segundos, olhando para o chão, e desça devagar."
+  ]
+ },
+ "plank": {
+  "description": {
+   "en": "Hold your body in a straight line on your forearms and toes. Nothing moves: the work is in not letting your hips drop.",
+   "pt": "Segure o corpo reto, apoiado nos antebraços e na ponta dos pés. Nada se mexe: o trabalho é não deixar o quadril cair."
+  },
+  "stepsPt": [
+   "Apoie os antebraços e as pontas dos pés no chão, cotovelos embaixo dos ombros.",
+   "Contraia a barriga e mantenha o corpo em linha reta, sem deixar o quadril cair.",
+   "Segure a posição e continue respirando."
+  ]
+ },
+ "side-plank": {
+  "description": {
+   "en": "Hold your body in a straight line on one forearm, facing sideways, with your hips off the floor.",
+   "pt": "Segure o corpo reto de lado, apoiado em um antebraço, com o quadril fora do chão."
+  },
+  "stepsPt": [
+   "Deite de lado com as pernas esticadas e apoie a mão ou o antebraço no chão, embaixo do ombro.",
+   "Suba o quadril até o corpo ficar em linha reta e eleve o outro braço.",
+   "Segure sem deixar o quadril cair. Troque de lado."
+  ]
+ },
+ "dead-bug": {
+  "description": {
+   "en": "On your back, lower the opposite arm and leg towards the floor while your lower back stays still.",
+   "pt": "De costas, desça o braço e a perna de lados opostos em direção ao chão, sem mexer a lombar."
+  },
+  "stepsPt": [
+   "Deite de costas, braços para cima, quadril e joelhos a 90 graus.",
+   "Com a lombar colada no chão, estique devagar um braço para trás e a perna oposta para a frente.",
+   "Volte e troque de lado, sem tirar a lombar do chão."
+  ]
+ },
+ "goblet-squat": {
+  "description": {
+   "en": "A squat with the weight held against your chest. The load in front helps you keep your trunk upright.",
+   "pt": "Agachamento segurando o peso junto ao peito. A carga na frente ajuda a manter o tronco em pé."
+  },
+  "stepsPt": [
+   "Segure o peso junto ao peito com as duas mãos, pés na largura dos ombros.",
+   "Agache entre os joelhos, com as costas retas e o peito aberto.",
+   "Empurre o chão e suba."
+  ]
+ },
+ "dumbbell-bench-press": {
+  "description": {
+   "en": "Press two dumbbells up from chest height while lying on a flat bench. Each arm carries its own load.",
+   "pt": "Empurre dois halteres para cima a partir do peito, deitado no banco reto. Cada braço carrega a própria carga."
+  },
+  "stepsPt": [
+   "Deite no banco com um halter em cada mão acima do peito e os pés firmes no chão.",
+   "Desça com controle até os cotovelos ficarem mais ou menos na altura do banco.",
+   "Empurre os halteres para cima até esticar os braços."
+  ]
+ },
+ "one-arm-dumbbell-row": {
+  "description": {
+   "en": "With one hand on the bench for support, pull the dumbbell up towards your waist and lower it slowly.",
+   "pt": "Com uma mão apoiada no banco, puxe o halter em direção à cintura e desça devagar."
+  },
+  "stepsPt": [
+   "Apoie no banco um joelho e a mão do mesmo lado, com as costas retas. Segure o halter com a outra mão.",
+   "Puxe até o lado da cintura, com o cotovelo perto do corpo.",
+   "Desça devagar até esticar o braço. Termine a série e troque de lado."
+  ]
+ },
+ "stiff-legged-deadlift": {
+  "description": {
+   "en": "Bend at the hips with nearly straight legs, lowering the dumbbells close to your body, then stand up again.",
+   "pt": "Dobre o quadril com as pernas quase retas, desça os halteres perto do corpo e volte a ficar em pé."
+  },
+  "stepsPt": [
+   "Em pé, segure os halteres à frente das coxas, com os joelhos levemente dobrados.",
+   "Leve o quadril para trás e desça os halteres perto das pernas, com as costas retas.",
+   "Ao sentir alongar a parte de trás das coxas, leve o quadril para a frente e suba."
+  ]
+ },
+ "dumbbell-shoulder-press": {
+  "description": {
+   "en": "Sitting down, press two dumbbells from shoulder height to above your head and lower them under control.",
+   "pt": "Sentado, empurre dois halteres da altura dos ombros até acima da cabeça e desça com controle."
+  },
+  "stepsPt": [
+   "Sente com as costas apoiadas e segure os halteres na altura dos ombros, palmas para a frente.",
+   "Empurre para cima até esticar os braços, sem arquear a lombar.",
+   "Desça devagar até a altura dos ombros."
+  ]
+ },
+ "dumbbell-lunge": {
+  "description": {
+   "en": "Step forward with a dumbbell in each hand, lower your back knee towards the floor and push back up.",
+   "pt": "Dê um passo à frente com um halter em cada mão, desça o joelho de trás em direção ao chão e empurre de volta."
+  },
+  "stepsPt": [
+   "Em pé, um halter em cada mão.",
+   "Dê um passo longo à frente e desça reto até o joelho de trás quase tocar o chão.",
+   "Empurre com o pé da frente para voltar. Termine a série e troque de perna."
+  ]
+ },
+ "split-squat": {
+  "description": {
+   "en": "Squat on one leg with your back foot resting on a bench and a dumbbell in each hand.",
+   "pt": "Agache em uma perna só, com o pé de trás apoiado no banco e um halter em cada mão."
+  },
+  "stepsPt": [
+   "Segure um halter em cada mão e apoie o pé de trás no banco.",
+   "Dobre o joelho da frente e desça reto, com o peso no pé da frente.",
+   "Empurre o chão e suba. Termine a série e troque de perna."
+  ]
+ },
+ "dumbbell-step-up": {
+  "description": {
+   "en": "Step up onto a bench with a dumbbell in each hand, pushing through the foot that is on top.",
+   "pt": "Suba no banco com um halter em cada mão, fazendo força com o pé que está em cima."
+  },
+  "stepsPt": [
+   "Segure um halter em cada mão e apoie um pé inteiro no banco.",
+   "Empurre com essa perna até ficar em pé sobre o banco.",
+   "Desça com controle. Termine a série e troque de perna."
+  ]
+ },
+ "dumbbell-curl": {
+  "description": {
+   "en": "Bend your elbows to bring the dumbbells up to your shoulders, keeping your upper arms still.",
+   "pt": "Dobre os cotovelos para levar os halteres até os ombros, sem mexer a parte de cima dos braços."
+  },
+  "stepsPt": [
+   "Em pé, um halter em cada mão, palmas para a frente e cotovelos junto ao corpo.",
+   "Dobre os cotovelos e suba os halteres até a altura dos ombros, sem mover a parte de cima dos braços.",
+   "Desça devagar até esticar os braços."
+  ]
+ },
+ "dumbbell-calf-raise": {
+  "description": {
+   "en": "Rise onto the balls of your feet with a dumbbell in each hand, pause, and lower your heels slowly.",
+   "pt": "Suba na ponta dos pés com um halter em cada mão, segure um instante e desça os calcanhares devagar."
+  },
+  "stepsPt": [
+   "Segure os halteres ao lado do corpo e apoie a parte da frente dos pés em um degrau, com os calcanhares para fora.",
+   "Suba na ponta dos pés o máximo que puder e segure um segundo.",
+   "Desça os calcanhares devagar até sentir alongar."
+  ]
+ },
+ "leg-press": {
+  "description": {
+   "en": "Push the platform away with your feet while your back stays against the pad.",
+   "pt": "Empurre a plataforma com os pés, mantendo as costas apoiadas no encosto."
+  },
+  "stepsPt": [
+   "Sente com as costas e o quadril apoiados e os pés na largura dos ombros na plataforma.",
+   "Solte a trava e desça a plataforma até uns 90° nos joelhos.",
+   "Empurre com os calcanhares para voltar, sem travar os joelhos. Recoloque a trava ao terminar."
+  ]
+ },
+ "lying-leg-curl": {
+  "description": {
+   "en": "Lie face down on the machine and bend your knees to bring the pad towards your glutes.",
+   "pt": "Deite de barriga para baixo na máquina e dobre os joelhos para trazer o apoio em direção aos glúteos."
+  },
+  "stepsPt": [
+   "Deite de bruços na máquina com o apoio logo acima dos calcanhares.",
+   "Dobre os joelhos e leve o apoio em direção aos glúteos, sem tirar o quadril do banco.",
+   "Volte devagar até quase esticar as pernas."
+  ]
+ },
+ "standing-calf-raise": {
+  "description": {
+   "en": "With the pads on your shoulders, rise as high as you can on the balls of your feet and lower slowly.",
+   "pt": "Com os apoios nos ombros, suba o máximo que der na ponta dos pés e desça devagar."
+  },
+  "stepsPt": [
+   "Encaixe os ombros nos apoios e coloque a parte da frente dos pés no degrau, com os calcanhares livres.",
+   "Suba na ponta dos pés o máximo que puder e segure um instante.",
+   "Desça devagar até sentir a panturrilha alongar."
+  ]
+ },
+ "lat-pulldown": {
+  "description": {
+   "en": "Sitting down, pull the wide bar from above your head to the top of your chest, leading with the elbows.",
+   "pt": "Sentado, puxe a barra larga do alto até a parte de cima do peito, guiando pelos cotovelos."
+  },
+  "stepsPt": [
+   "Sente com as coxas presas no apoio e segure a barra mais aberta que os ombros.",
+   "Puxe a barra até o alto do peito, cotovelos para baixo, sem balançar o corpo.",
+   "Volte devagar até esticar os braços."
+  ]
+ },
+ "seated-cable-row": {
+  "description": {
+   "en": "Sit with your legs supported and pull the handle to your waist, bringing your shoulder blades together.",
+   "pt": "Sentado e com os pés apoiados, puxe a alça até a cintura, juntando as escápulas."
+  },
+  "stepsPt": [
+   "Sente com o tronco ereto, pés na plataforma e joelhos levemente dobrados, e segure o puxador.",
+   "Puxe até a barriga juntando as escápulas, sem jogar o tronco para trás.",
+   "Volte devagar até esticar os braços."
+  ]
+ },
+ "triceps-pushdown": {
+  "description": {
+   "en": "Push the cable bar down until your arms are straight, keeping your elbows by your sides.",
+   "pt": "Empurre a barra da polia para baixo até esticar os braços, com os cotovelos junto ao corpo."
+  },
+  "stepsPt": [
+   "De frente para a polia alta, segure a barra com as palmas para baixo e os cotovelos junto ao corpo.",
+   "Empurre a barra para baixo até esticar os braços, movendo só os antebraços.",
+   "Volte devagar ao início."
+  ]
+ },
+ "barbell-squat": {
+  "description": {
+   "en": "Squat with a barbell across your upper back. It works the thighs and glutes, and the trunk holds everything steady.",
+   "pt": "Agache com a barra apoiada na parte de cima das costas. Trabalha coxas e glúteos, e o tronco segura tudo firme."
+  },
+  "stepsPt": [
+   "Apoie a barra na parte alta das costas, abaixo do pescoço. Pés na largura dos ombros, pontas um pouco para fora.",
+   "Dobre quadril e joelhos e desça com as costas retas e o peito aberto, até as coxas ficarem quase paralelas ao chão.",
+   "Empurre o chão e suba, com os joelhos na direção dos pés."
+  ]
+ },
+ "barbell-bench-press": {
+  "description": {
+   "en": "Lying on a flat bench, lower the bar to your chest and press it back up until your arms are straight.",
+   "pt": "Deitado no banco reto, desça a barra até o peito e empurre de volta até esticar os braços."
+  },
+  "stepsPt": [
+   "Deite no banco e segure a barra um pouco além da largura dos ombros, braços esticados acima do peito.",
+   "Desça a barra com controle até encostar no meio do peito.",
+   "Empurre de volta até esticar os braços."
+  ]
+ },
+ "barbell-deadlift": {
+  "description": {
+   "en": "Lift the bar from the floor until you are standing tall, keeping it close to your legs and your back flat.",
+   "pt": "Tire a barra do chão até ficar em pé, com ela perto das pernas e as costas retas."
+  },
+  "stepsPt": [
+   "Fique com a barra sobre o meio dos pés. Dobre quadril e joelhos e segure-a por fora das pernas.",
+   "Com as costas retas e o peito aberto, empurre o chão e fique em pé, com a barra perto do corpo.",
+   "Leve o quadril para trás e desça a barra até o chão com controle."
+  ]
+ },
+ "bent-over-barbell-row": {
+  "description": {
+   "en": "Leaning forward from the hips, pull the bar towards your belly and lower it without moving your trunk.",
+   "pt": "Com o tronco inclinado à frente, puxe a barra em direção à barriga e desça sem mexer o tronco."
+  },
+  "stepsPt": [
+   "Segure a barra com as palmas voltadas para você, dobre um pouco os joelhos e incline o tronco com as costas retas.",
+   "Puxe a barra até a barriga, cotovelos perto do corpo, juntando as escápulas.",
+   "Desça devagar até esticar os braços, sem levantar o tronco."
+  ]
+ },
+ "barbell-stiff-leg-deadlift": {
+  "description": {
+   "en": "Lower the bar along your legs by bending at the hips, with your knees almost straight, then stand up.",
+   "pt": "Desça a barra rente às pernas dobrando o quadril, com os joelhos quase retos, e volte a ficar em pé."
+  },
+  "stepsPt": [
+   "Em pé, segure a barra à frente das coxas, com os joelhos levemente dobrados.",
+   "Leve o quadril para trás e desça a barra perto das pernas, com as costas retas.",
+   "Ao sentir alongar a parte de trás das coxas, leve o quadril para a frente e suba."
+  ]
+ },
+ "barbell-curl": {
+  "description": {
+   "en": "Standing, curl the bar up to your shoulders with your elbows by your sides, then lower it slowly.",
+   "pt": "Em pé, suba a barra até os ombros com os cotovelos junto ao corpo e desça devagar."
+  },
+  "stepsPt": [
+   "Em pé, segure a barra na largura dos ombros, palmas para a frente e cotovelos junto ao corpo.",
+   "Dobre os cotovelos e suba a barra até a altura dos ombros, sem mover a parte de cima dos braços.",
+   "Desça devagar até esticar os braços."
+  ]
+ },
+ "standing-military-press": {
+  "description": {
+   "en": "Standing, press the bar from your shoulders to above your head, with your trunk firm and no push from the legs.",
+   "pt": "Em pé, empurre a barra dos ombros até acima da cabeça, com o tronco firme e sem impulso das pernas."
+  },
+  "stepsPt": [
+   "Em pé, segure a barra na altura dos ombros, com as mãos um pouco mais abertas que eles.",
+   "Contraia a barriga e empurre a barra acima da cabeça até esticar os braços, sem arquear as costas.",
+   "Desça devagar até os ombros."
+  ]
+ },
+ "upright-barbell-row": {
+  "description": {
+   "en": "Pull the bar straight up along the front of your body, letting your elbows lead the movement.",
+   "pt": "Puxe a barra para cima rente à frente do corpo, deixando os cotovelos guiarem o movimento."
+  },
+  "stepsPt": [
+   "Em pé, segure a barra à frente das coxas, com as mãos um pouco mais fechadas que os ombros.",
+   "Puxe a barra para cima perto do corpo, guiando com os cotovelos, até a altura do peito.",
+   "Desça devagar."
+  ]
+ },
+ "barbell-shrug": {
+  "description": {
+   "en": "Hold the bar with straight arms and lift your shoulders towards your ears, then lower them slowly.",
+   "pt": "Segure a barra com os braços retos e suba os ombros em direção às orelhas. Depois desça devagar."
+  },
+  "stepsPt": [
+   "Em pé, segure a barra à frente das coxas, com os braços esticados.",
+   "Suba os ombros em direção às orelhas o máximo que puder, sem dobrar os cotovelos.",
+   "Segure um segundo e desça devagar."
+  ]
+ },
+ "dumbbell-shrug": {
+  "description": {
+   "en": "With a dumbbell in each hand, lift your shoulders towards your ears without bending your elbows.",
+   "pt": "Com um halter em cada mão, suba os ombros em direção às orelhas sem dobrar os cotovelos."
+  },
+  "stepsPt": [
+   "Em pé, um halter em cada mão, braços esticados ao lado do corpo.",
+   "Suba os ombros em direção às orelhas o máximo que puder, sem dobrar os cotovelos.",
+   "Segure um segundo e desça devagar."
+  ]
+ },
+ "dumbbell-squat": {
+  "description": {
+   "en": "Squat with a dumbbell in each hand, arms hanging by your sides.",
+   "pt": "Agache com um halter em cada mão e os braços soltos ao lado do corpo."
+  },
+  "stepsPt": [
+   "Em pé, um halter em cada mão ao lado do corpo, pés na largura dos ombros.",
+   "Dobre quadril e joelhos e desça com as costas retas e o peito aberto.",
+   "Empurre o chão e suba."
+  ]
+ },
+ "hammer-curl": {
+  "description": {
+   "en": "A dumbbell curl with your palms facing each other. It also works the forearm.",
+   "pt": "Rosca com halteres e as palmas viradas uma para a outra. Trabalha também o antebraço."
+  },
+  "stepsPt": [
+   "Em pé, segure um halter em cada mão, palmas voltadas para o corpo e cotovelos junto ao tronco.",
+   "Dobre os cotovelos e suba os halteres até a altura dos ombros, sem girar os punhos.",
+   "Desça devagar até esticar os braços."
+  ]
+ },
+ "side-lateral-raise": {
+  "description": {
+   "en": "Raise the dumbbells out to the sides until your arms are level with your shoulders, elbows slightly bent.",
+   "pt": "Suba os halteres para os lados até a altura dos ombros, com os cotovelos levemente dobrados."
+  },
+  "stepsPt": [
+   "Em pé, segure um halter em cada mão ao lado do corpo.",
+   "Com os cotovelos um pouco dobrados, suba os braços para os lados até a altura dos ombros, sem balançar.",
+   "Desça devagar até o início."
+  ]
+ },
+ "front-dumbbell-raise": {
+  "description": {
+   "en": "Raise the dumbbells in front of you to shoulder height with nearly straight arms, without swinging.",
+   "pt": "Suba os halteres à frente até a altura dos ombros, com os braços quase retos e sem balançar."
+  },
+  "stepsPt": [
+   "Em pé, segure os halteres à frente das coxas, palmas viradas para as pernas.",
+   "Suba os dois braços à frente até a altura dos ombros, cotovelos levemente dobrados e sem balançar.",
+   "Desça devagar."
+  ]
+ },
+ "dumbbell-flyes": {
+  "description": {
+   "en": "Lying on a flat bench, open your arms wide with a slight bend in the elbows and close them above your chest.",
+   "pt": "Deitado no banco reto, abra os braços com os cotovelos levemente dobrados e feche acima do peito."
+  },
+  "stepsPt": [
+   "Deite no banco com os halteres acima do peito, palmas viradas uma para a outra e cotovelos levemente dobrados.",
+   "Abra os braços em um arco amplo até sentir o peito alongar.",
+   "Junte os halteres de novo pelo mesmo caminho."
+  ]
+ },
+ "incline-dumbbell-press": {
+  "description": {
+   "en": "Press two dumbbells up on an incline bench. The angle puts more of the work on the upper chest.",
+   "pt": "Empurre dois halteres para cima no banco inclinado. O ângulo exige mais da parte de cima do peito."
+  },
+  "stepsPt": [
+   "Deite no banco inclinado com um halter em cada mão na altura dos ombros e os pés firmes no chão.",
+   "Empurre os halteres para cima até esticar os braços acima do peito.",
+   "Desça devagar até o início."
+  ]
+ },
+ "tricep-dumbbell-kickback": {
+  "description": {
+   "en": "Leaning forward with your upper arms still, straighten your elbows to take the dumbbells back.",
+   "pt": "Com o tronco inclinado e a parte de cima dos braços parada, estique os cotovelos e leve os halteres para trás."
+  },
+  "stepsPt": [
+   "Segure um halter em cada mão e incline o tronco com as costas retas, braços junto ao corpo.",
+   "Estique os cotovelos e leve os halteres para trás, sem mover a parte de cima dos braços.",
+   "Dobre os cotovelos devagar para voltar."
+  ]
+ },
+ "reverse-flyes": {
+  "description": {
+   "en": "Leaning forward, open your arms out to the sides to work the back of the shoulders.",
+   "pt": "Com o tronco inclinado à frente, abra os braços para os lados para trabalhar a parte de trás dos ombros."
+  },
+  "stepsPt": [
+   "Dobre um pouco os joelhos e incline o tronco com as costas retas, halteres soltos para baixo.",
+   "Abra os braços para os lados até a altura dos ombros, cotovelos levemente dobrados.",
+   "Junte as escápulas e desça devagar."
+  ]
+ },
+ "crunches": {
+  "description": {
+   "en": "Lift your shoulders off the floor by curling your trunk, while your lower back stays down.",
+   "pt": "Tire os ombros do chão enrolando o tronco, com a lombar sempre apoiada."
+  },
+  "stepsPt": [
+   "Deite de costas, joelhos dobrados, pés no chão e mãos de leve ao lado da cabeça.",
+   "Solte o ar e tire os ombros do chão, sem puxar o pescoço.",
+   "Desça devagar."
+  ]
+ },
+ "lying-leg-raise": {
+  "description": {
+   "en": "On your back, raise your legs and lower them slowly without letting your lower back lift off the floor.",
+   "pt": "De costas, suba as pernas e desça devagar, sem deixar a lombar sair do chão."
+  },
+  "stepsPt": [
+   "Deite de costas com as pernas esticadas e os braços ao lado do corpo.",
+   "Com a lombar colada no chão, suba as pernas até apontarem para o teto.",
+   "Desça devagar e pare antes de a lombar sair do chão."
+  ]
+ },
+ "pullups": {
+  "description": {
+   "en": "Hang from the bar with your palms facing away and pull yourself up until your chin passes the bar.",
+   "pt": "Pendure na barra com as palmas para a frente e puxe o corpo até o queixo passar da barra."
+  },
+  "stepsPt": [
+   "Pendure-se na barra com as palmas para a frente e as mãos mais abertas que os ombros.",
+   "Puxe o corpo até o queixo passar da barra, levando os cotovelos para baixo.",
+   "Desça devagar até esticar os braços."
+  ]
+ },
+ "chin-up": {
+  "description": {
+   "en": "A pull-up with your palms facing you, which brings in more of the biceps.",
+   "pt": "Barra fixa com as palmas viradas para você, o que usa mais o bíceps."
+  },
+  "stepsPt": [
+   "Pendure-se na barra com as palmas viradas para você, mãos na largura dos ombros.",
+   "Puxe o corpo até o queixo passar da barra, com os cotovelos próximos ao tronco.",
+   "Desça devagar até esticar os braços."
+  ]
+ },
+ "bench-dips": {
+  "description": {
+   "en": "With your hands on the bench behind you, bend your elbows to lower your hips, then push back up.",
+   "pt": "Com as mãos no banco atrás do corpo, dobre os cotovelos para descer o quadril e empurre de volta."
+  },
+  "stepsPt": [
+   "Segure a borda do banco atrás de você, com as pernas esticadas à frente e o quadril fora do banco.",
+   "Dobre os cotovelos e desça o corpo até uns 90 graus.",
+   "Empurre com as mãos até esticar os braços."
+  ]
+ },
+ "leg-extensions": {
+  "description": {
+   "en": "Sitting on the machine, straighten your knees to lift the pad and lower it slowly.",
+   "pt": "Sentado na máquina, estique os joelhos para subir o apoio e desça devagar."
+  },
+  "stepsPt": [
+   "Sente na máquina com o apoio logo acima dos pés e segure as alças laterais.",
+   "Estique os joelhos até as pernas ficarem retas à frente.",
+   "Segure um segundo e desça devagar."
+  ]
+ },
+ "incline-barbell-bench-press": {
+  "description": {
+   "en": "A barbell press on an incline bench, with more work for the upper chest and the front of the shoulders.",
+   "pt": "Supino com barra no banco inclinado, com mais trabalho para a parte de cima do peito e a frente dos ombros."
+  },
+  "stepsPt": [
+   "Deite no banco inclinado e segure a barra um pouco além da largura dos ombros, braços esticados.",
+   "Desça a barra com controle até o alto do peito.",
+   "Empurre de volta até esticar os braços."
+  ]
+ },
+ "close-grip-bench-press": {
+  "description": {
+   "en": "A bench press with your hands about shoulder width apart, which moves more of the work to the triceps.",
+   "pt": "Supino com as mãos mais ou menos na largura dos ombros, o que passa mais trabalho para o tríceps."
+  },
+  "stepsPt": [
+   "Deite no banco e segure a barra na largura dos ombros, braços esticados acima do peito.",
+   "Desça até o meio do peito, com os cotovelos próximos ao corpo.",
+   "Empurre até esticar os braços."
+  ]
+ },
+ "ez-bar-skullcrusher": {
+  "description": {
+   "en": "Lying on the bench, bend your elbows to lower the bar towards your forehead and straighten them again.",
+   "pt": "Deitado no banco, dobre os cotovelos para descer a barra em direção à testa e estique de novo."
+  },
+  "stepsPt": [
+   "Deite no banco e segure a barra W acima do peito, com os braços esticados.",
+   "Sem mover a parte de cima dos braços, dobre os cotovelos e desça a barra em direção à testa.",
+   "Estique os braços para voltar ao início."
+  ]
+ },
+ "ez-bar-curl": {
+  "description": {
+   "en": "A standing curl with an EZ bar. The bent shape is often easier on the wrists.",
+   "pt": "Rosca em pé com a barra W. O formato dobrado costuma ser mais confortável para os punhos."
+  },
+  "stepsPt": [
+   "Em pé, segure a barra W pelas partes inclinadas, palmas para a frente e cotovelos junto ao corpo.",
+   "Dobre os cotovelos e suba a barra até a altura dos ombros, sem mover a parte de cima dos braços.",
+   "Desça devagar até esticar os braços."
+  ]
+ },
+ "preacher-curl": {
+  "description": {
+   "en": "A curl with your upper arms resting on a sloped pad, so your body cannot swing to help.",
+   "pt": "Rosca com os braços apoiados no banco Scott, para o corpo não ajudar com balanço."
+  },
+  "stepsPt": [
+   "Sente com a parte de trás dos braços no apoio e segure a barra com as palmas para cima.",
+   "Dobre os cotovelos e traga a barra em direção aos ombros.",
+   "Desça devagar até quase esticar os braços."
+  ]
+ },
+ "good-morning": {
+  "description": {
+   "en": "With the bar on your upper back, bend forward from the hips with a flat back and stand up again.",
+   "pt": "Com a barra na parte de cima das costas, incline o tronco pelo quadril com as costas retas e volte a ficar em pé."
+  },
+  "stepsPt": [
+   "Apoie a barra na parte alta das costas, abaixo do pescoço, com os joelhos levemente dobrados.",
+   "Leve o quadril para trás e incline o tronco com as costas retas, até sentir alongar a parte de trás das coxas.",
+   "Leve o quadril para a frente e suba."
+  ]
+ },
+ "barbell-hip-thrust": {
+  "description": {
+   "en": "With your upper back on a bench and the bar over your hips, push your hips up until your trunk is level.",
+   "pt": "Com as costas apoiadas no banco e a barra sobre o quadril, suba o quadril até o tronco ficar na horizontal."
+  },
+  "stepsPt": [
+   "Apoie a parte alta das costas no banco, com a barra acolchoada sobre o quadril e os pés no chão.",
+   "Empurre com os calcanhares e suba o quadril até alinhar ombros, quadril e joelhos.",
+   "Contraia os glúteos por um instante e desça devagar."
+  ]
+ },
+ "standing-dumbbell-press": {
+  "description": {
+   "en": "Standing, press two dumbbells from your shoulders to above your head without leaning back.",
+   "pt": "Em pé, empurre dois halteres dos ombros até acima da cabeça, sem inclinar o corpo para trás."
+  },
+  "stepsPt": [
+   "Em pé, segure os halteres na altura dos ombros, palmas para a frente.",
+   "Contraia a barriga e empurre para cima até esticar os braços, sem inclinar para trás.",
+   "Desça devagar até a altura dos ombros."
+  ]
+ },
+ "standing-dumbbell-triceps-extension": {
+  "description": {
+   "en": "Hold one dumbbell above your head with both hands, lower it behind you and straighten your arms again.",
+   "pt": "Segure um halter acima da cabeça com as duas mãos, desça atrás da cabeça e estique os braços de novo."
+  },
+  "stepsPt": [
+   "Em pé, segure um halter com as duas mãos acima da cabeça, braços esticados.",
+   "Dobre os cotovelos e desça o halter atrás da cabeça, com os cotovelos apontando para cima.",
+   "Estique os braços para voltar."
+  ]
+ },
+ "bent-over-dumbbell-row": {
+  "description": {
+   "en": "Leaning forward from the hips, pull both dumbbells to the sides of your trunk and lower them slowly.",
+   "pt": "Com o tronco inclinado à frente, puxe os dois halteres para os lados do tronco e desça devagar."
+  },
+  "stepsPt": [
+   "Segure os halteres com as palmas viradas uma para a outra. Dobre um pouco os joelhos e incline o tronco, com as costas retas.",
+   "Puxe os halteres até a lateral do corpo, com os cotovelos próximos ao tronco.",
+   "Junte as escápulas e desça devagar."
+  ]
+ },
+ "incline-dumbbell-flyes": {
+  "description": {
+   "en": "Open and close your arms on an incline bench, keeping the same slight bend in your elbows.",
+   "pt": "Abra e feche os braços no banco inclinado, mantendo os cotovelos sempre levemente dobrados."
+  },
+  "stepsPt": [
+   "Deite no banco inclinado com os halteres acima do peito, palmas viradas uma para a outra e cotovelos levemente dobrados.",
+   "Abra os braços em um arco amplo até sentir o peito alongar.",
+   "Junte os halteres de novo pelo mesmo caminho."
+  ]
+ },
+ "seated-side-lateral-raise": {
+  "description": {
+   "en": "A lateral raise done sitting down, which makes it harder to swing the weights up.",
+   "pt": "Elevação lateral feita sentado, o que dificulta usar o balanço do corpo."
+  },
+  "stepsPt": [
+   "Sente na ponta do banco com um halter em cada mão, braços ao lado do corpo.",
+   "Suba os braços para os lados até a altura dos ombros, cotovelos levemente dobrados e sem balançar.",
+   "Desça devagar."
+  ]
+ },
+ "dumbbell-side-bend": {
+  "description": {
+   "en": "With a dumbbell in one hand, bend your trunk to that side and come back up straight.",
+   "pt": "Com um halter em uma mão, incline o tronco para esse lado e volte até ficar reto."
+  },
+  "stepsPt": [
+   "Em pé, segure um halter em uma mão e apoie a outra na cintura.",
+   "Incline o tronco devagar para o lado do halter, dobrando só a cintura.",
+   "Suba e incline um pouco para o outro lado. Termine a série e troque de mão."
+  ]
+ },
+ "cable-crossover": {
+  "description": {
+   "en": "Bring the two cable handles together in front of your body in a wide arc.",
+   "pt": "Junte as duas alças da polia na frente do corpo, em um arco aberto."
+  },
+  "stepsPt": [
+   "Deixe as polias no alto, segure um puxador em cada mão e dê um passo à frente, com o tronco levemente inclinado.",
+   "Com os cotovelos um pouco dobrados, junte as mãos à frente do corpo em um arco amplo.",
+   "Volte devagar até sentir o peito alongar."
+  ]
+ },
+ "rope-pushdown": {
+  "description": {
+   "en": "Push the rope down until your arms are straight, opening the ends at the bottom.",
+   "pt": "Empurre a corda para baixo até esticar os braços, abrindo as pontas no final."
+  },
+  "stepsPt": [
+   "Segure a corda na polia alta, cotovelos dobrados e junto ao corpo.",
+   "Empurre a corda para baixo até esticar os braços, movendo só os antebraços.",
+   "Deixe subir devagar até dobrar os cotovelos de novo."
+  ]
+ },
+ "straight-arm-pulldown": {
+  "description": {
+   "en": "With your arms almost straight, pull the bar down in an arc from above to your thighs.",
+   "pt": "Com os braços quase retos, puxe a barra em arco do alto até as coxas."
+  },
+  "stepsPt": [
+   "De frente para a polia alta, segure a barra com os braços esticados e incline um pouco o tronco.",
+   "Puxe a barra em arco até as coxas, com os braços quase esticados.",
+   "Deixe subir devagar até o início."
+  ]
+ },
+ "cable-curl": {
+  "description": {
+   "en": "A standing curl on the low pulley. The cable keeps tension on the biceps all the way.",
+   "pt": "Rosca em pé na polia baixa. O cabo mantém a tensão no bíceps o tempo todo."
+  },
+  "stepsPt": [
+   "De frente para a polia baixa, segure a barra com as palmas para cima e cotovelos junto ao corpo.",
+   "Dobre os cotovelos e leve a barra até os ombros, sem mover a parte de cima dos braços.",
+   "Desça devagar até esticar os braços."
+  ]
+ },
+ "underhand-cable-pulldown": {
+  "description": {
+   "en": "A lat pulldown with your palms facing you and your hands closer together.",
+   "pt": "Puxada com as palmas viradas para você e as mãos mais próximas."
+  },
+  "stepsPt": [
+   "Sente com as coxas presas no apoio e segure a barra na largura dos ombros, palmas para você.",
+   "Puxe a barra até a parte alta do peito, levando os cotovelos para baixo e para trás.",
+   "Deixe subir devagar até esticar os braços."
+  ]
+ },
+ "butterfly": {
+  "description": {
+   "en": "Sitting on the machine, bring its arms together in front of your chest and open them slowly.",
+   "pt": "Sentado na máquina, junte os braços dela na frente do peito e abra devagar."
+  },
+  "stepsPt": [
+   "Sente com as costas no apoio e segure as alças, braços abertos e cotovelos levemente dobrados.",
+   "Junte as alças na frente do peito em um arco amplo.",
+   "Abra devagar até sentir o peito alongar."
+  ]
+ },
+ "seated-leg-curl": {
+  "description": {
+   "en": "Sitting on the machine, bend your knees to push the pad down and back.",
+   "pt": "Sentado na máquina, dobre os joelhos para levar o apoio para baixo e para trás."
+  },
+  "stepsPt": [
+   "Sente com as costas no apoio e as pernas esticadas, o rolo atrás dos tornozelos.",
+   "Dobre os joelhos e puxe o rolo para baixo e para trás.",
+   "Volte devagar até quase esticar as pernas."
+  ]
+ },
+ "seated-calf-raise": {
+  "description": {
+   "en": "With the pad on your thighs, lift your heels as high as you can and lower them slowly.",
+   "pt": "Com o apoio sobre as coxas, suba os calcanhares o máximo que der e desça devagar."
+  },
+  "stepsPt": [
+   "Sente com o apoio sobre os joelhos e a parte da frente dos pés na plataforma, calcanhares baixos.",
+   "Empurre com a ponta dos pés e suba os calcanhares o máximo que puder.",
+   "Segure um instante e desça devagar até alongar as panturrilhas."
+  ]
+ },
+ "thigh-abductor": {
+  "description": {
+   "en": "Sitting on the machine, push your knees apart against the pads and return slowly.",
+   "pt": "Sentado na máquina, abra os joelhos contra os apoios e volte devagar."
+  },
+  "stepsPt": [
+   "Sente com as costas no apoio, pernas juntas e as almofadas na parte de fora das coxas.",
+   "Empurre as pernas para fora até onde for confortável.",
+   "Volte devagar, sem deixar o peso bater."
+  ]
+ },
+ "thigh-adductor": {
+  "description": {
+   "en": "Sitting on the machine, bring your knees together against the pads and return slowly.",
+   "pt": "Sentado na máquina, feche os joelhos contra os apoios e volte devagar."
+  },
+  "stepsPt": [
+   "Sente com as costas no apoio, pernas abertas e as almofadas na parte de dentro das coxas.",
+   "Feche as pernas até as almofadas quase se tocarem.",
+   "Abra devagar até sentir um leve alongamento."
+  ]
+ },
+ "reverse-crunch": {
+  "description": {
+   "en": "On your back, curl your hips off the floor to bring your knees towards your chest.",
+   "pt": "De costas, enrole o quadril para fora do chão, trazendo os joelhos em direção ao peito."
+  },
+  "stepsPt": [
+   "Deite de costas, braços ao lado do corpo, quadril e joelhos dobrados a 90 graus.",
+   "Tire o quadril do chão e leve os joelhos em direção ao peito.",
+   "Desça o quadril devagar, sem balançar as pernas."
+  ]
+ },
+ "front-barbell-squat": {
+  "description": {
+   "en": "Squat with the bar resting on the front of your shoulders and your elbows high. The trunk stays more upright.",
+   "pt": "Agache com a barra apoiada na frente dos ombros e os cotovelos altos. O tronco fica mais em pé."
+  },
+  "stepsPt": [
+   "Apoie a barra na frente dos ombros, braços cruzados sobre ela e cotovelos altos.",
+   "Desça o quadril até as coxas ficarem quase paralelas ao chão, com o peito aberto.",
+   "Empurre o chão e fique em pé."
+  ]
+ },
+ "sumo-deadlift": {
+  "description": {
+   "en": "A deadlift with your feet wide and your hands between your legs. The trunk stays more upright.",
+   "pt": "Levantamento terra com os pés afastados e as mãos entre as pernas. O tronco fica mais em pé."
+  },
+  "stepsPt": [
+   "Afaste bem os pés, pontas para fora, e segure a barra entre as pernas.",
+   "Com as costas retas, empurre o chão e fique em pé, com a barra perto do corpo.",
+   "Leve o quadril para trás, dobre os joelhos e desça a barra com controle."
+  ]
+ },
+ "romanian-deadlift": {
+  "description": {
+   "en": "From standing, push your hips back to lower the bar along your legs, with your knees slightly bent.",
+   "pt": "Partindo de pé, leve o quadril para trás e desça a barra rente às pernas, com os joelhos levemente dobrados."
+  },
+  "stepsPt": [
+   "Em pé, segure a barra à frente das coxas, com os joelhos levemente dobrados.",
+   "Leve o quadril para trás e desça a barra perto das pernas, costas retas, até sentir a parte de trás da coxa alongar.",
+   "Leve o quadril para a frente e volte a ficar em pé."
+  ]
+ },
+ "barbell-lunge": {
+  "description": {
+   "en": "Step forward with a bar on your upper back, lower your back knee and push back up.",
+   "pt": "Dê um passo à frente com a barra nas costas, desça o joelho de trás e empurre de volta."
+  },
+  "stepsPt": [
+   "Em pé, apoie a barra na parte alta das costas, pés na largura do quadril.",
+   "Dê um passo longo à frente e desça até o joelho de trás quase tocar o chão.",
+   "Empurre com o pé da frente para voltar. Termine a série e troque de perna."
+  ]
+ },
+ "plie-dumbbell-squat": {
+  "description": {
+   "en": "A squat with your feet wide and toes turned out, holding one dumbbell between your legs.",
+   "pt": "Agachamento com os pés afastados e as pontas para fora, segurando um halter entre as pernas."
+  },
+  "stepsPt": [
+   "Afaste bem os pés, pontas para fora, e segure um halter com as duas mãos entre as pernas.",
+   "Dobre os joelhos na direção das pontas dos pés e desça o quadril, com o tronco ereto.",
+   "Empurre com os calcanhares e fique em pé."
+  ]
+ },
+ "standing-barbell-calf-raise": {
+  "description": {
+   "en": "With a bar on your upper back, rise onto the balls of your feet and lower your heels slowly.",
+   "pt": "Com a barra nas costas, suba na ponta dos pés e desça os calcanhares devagar."
+  },
+  "stepsPt": [
+   "Apoie a barra na parte alta das costas e a parte da frente dos pés em um degrau, calcanhares baixos.",
+   "Suba os calcanhares o máximo que puder, com os joelhos esticados.",
+   "Segure um instante e desça devagar."
+  ]
+ },
+ "barbell-glute-bridge": {
+  "description": {
+   "en": "Lying on the floor with the bar over your hips, push your hips up until your body is straight.",
+   "pt": "Deitado no chão com a barra sobre o quadril, suba o quadril até o corpo ficar reto."
+  },
+  "stepsPt": [
+   "Deite de costas, joelhos dobrados e pés no chão, com a barra acolchoada sobre o quadril.",
+   "Empurre com os calcanhares e suba o quadril até alinhar ombros e joelhos.",
+   "Contraia os glúteos um instante e desça devagar."
+  ]
+ },
+ "seated-dumbbell-curl": {
+  "description": {
+   "en": "A dumbbell curl done sitting on a bench, with less help from the rest of the body.",
+   "pt": "Rosca com halteres feita sentado no banco, com menos ajuda do resto do corpo."
+  },
+  "stepsPt": [
+   "Sente na ponta do banco com um halter em cada mão, braços esticados ao lado do corpo.",
+   "Dobre os cotovelos e suba os halteres até os ombros, girando as palmas para cima.",
+   "Desça devagar até esticar os braços."
+  ]
+ },
+ "incline-hammer-curls": {
+  "description": {
+   "en": "A hammer curl on an incline bench, with your palms facing each other and your arms hanging back.",
+   "pt": "Rosca martelo no banco inclinado, com as palmas viradas uma para a outra e os braços soltos para trás."
+  },
+  "stepsPt": [
+   "Encoste no banco inclinado com um halter em cada mão, braços soltos e palmas uma para a outra.",
+   "Dobre os cotovelos e suba os halteres até os ombros, sem girar as mãos.",
+   "Desça devagar até esticar os braços."
+  ]
+ },
+ "alternate-dumbbell-curl": {
+  "description": {
+   "en": "Curl one dumbbell at a time, switching arms on each repetition.",
+   "pt": "Faça a rosca com um halter de cada vez, trocando de braço a cada repetição."
+  },
+  "stepsPt": [
+   "Em pé, segure um halter em cada mão, braços esticados ao lado do corpo.",
+   "Suba um halter até o ombro, girando a palma para cima, sem mover a parte de cima do braço.",
+   "Desça devagar e repita com o outro braço."
+  ]
+ },
+ "reverse-barbell-curl": {
+  "description": {
+   "en": "A barbell curl with your palms facing down, which works the forearms harder.",
+   "pt": "Rosca com barra e as palmas viradas para baixo, o que exige mais dos antebraços."
+  },
+  "stepsPt": [
+   "Em pé, segure a barra na largura dos ombros com as palmas para baixo e cotovelos junto ao corpo.",
+   "Dobre os cotovelos e suba a barra até a altura dos ombros, com os punhos retos.",
+   "Desça devagar até esticar os braços."
+  ]
+ },
+ "close-grip-barbell-curl": {
+  "description": {
+   "en": "A barbell curl with your hands closer than shoulder width.",
+   "pt": "Rosca com barra e as mãos mais próximas que a largura dos ombros."
+  },
+  "stepsPt": [
+   "Em pé, segure a barra com as mãos próximas e as palmas para a frente.",
+   "Dobre os cotovelos e suba a barra até os ombros, sem mover a parte de cima dos braços.",
+   "Desça devagar até esticar os braços."
+  ]
+ },
+ "wide-grip-barbell-curl": {
+  "description": {
+   "en": "A barbell curl with your hands wider than your shoulders.",
+   "pt": "Rosca com barra e as mãos mais afastadas que a largura dos ombros."
+  },
+  "stepsPt": [
+   "Em pé, segure a barra além da largura dos ombros, palmas para a frente.",
+   "Dobre os cotovelos e suba a barra até os ombros, com os cotovelos junto ao corpo.",
+   "Desça devagar até esticar os braços."
+  ]
+ },
+ "dumbbell-upright-row": {
+  "description": {
+   "en": "Pull two dumbbells up along the front of your body, with your elbows leading.",
+   "pt": "Puxe dois halteres para cima rente à frente do corpo, guiando pelos cotovelos."
+  },
+  "stepsPt": [
+   "Em pé, segure os halteres na frente das coxas, palmas para você.",
+   "Suba-os perto do corpo até a altura do peito, puxando com os cotovelos.",
+   "Desça devagar até esticar os braços."
+  ]
+ },
+ "dumbbell-scaption": {
+  "description": {
+   "en": "Raise the dumbbells to shoulder height at an angle between the front and the side.",
+   "pt": "Suba os halteres até a altura dos ombros na diagonal, entre a frente e o lado."
+  },
+  "stepsPt": [
+   "Em pé, segure um halter em cada mão, braços ao lado do corpo e polegares para a frente.",
+   "Suba os braços até a altura dos ombros, um pouco à frente do corpo, polegares para cima.",
+   "Desça devagar até o início."
+  ]
+ },
+ "dumbbell-bench-press-neutral-grip": {
+  "description": {
+   "en": "A dumbbell bench press with your palms facing each other and your elbows closer to your body.",
+   "pt": "Supino com halteres e as palmas viradas uma para a outra, com os cotovelos mais perto do corpo."
+  },
+  "stepsPt": [
+   "Deite no banco com os halteres acima do peito, braços esticados e palmas uma para a outra.",
+   "Desça os halteres até os lados do peito, com os cotovelos perto do corpo.",
+   "Empurre de volta até esticar os braços."
+  ]
+ },
+ "dumbbell-pullover": {
+  "description": {
+   "en": "Lying on a bench, lower one dumbbell behind your head with nearly straight arms and bring it back over your chest.",
+   "pt": "Deitado no banco, desça um halter atrás da cabeça com os braços quase retos e traga de volta acima do peito."
+  },
+  "stepsPt": [
+   "Deite no banco e segure um halter com as duas mãos acima do peito, braços quase esticados.",
+   "Desça o halter em arco para trás da cabeça até sentir alongar.",
+   "Volte pelo mesmo caminho até acima do peito."
+  ]
+ },
+ "reverse-grip-bent-over-row": {
+  "description": {
+   "en": "A bent-over row with your palms facing forward, which brings in more of the biceps.",
+   "pt": "Remada curvada com as palmas viradas para a frente, o que usa mais o bíceps."
+  },
+  "stepsPt": [
+   "Segure a barra com as palmas para a frente, dobre um pouco os joelhos e incline o tronco com as costas retas.",
+   "Puxe a barra até a cintura, com os cotovelos perto do corpo.",
+   "Desça devagar até esticar os braços."
+  ]
+ },
+ "reverse-grip-triceps-pushdown": {
+  "description": {
+   "en": "A cable pushdown with your palms facing up. Keep your elbows by your sides.",
+   "pt": "Tríceps na polia com as palmas viradas para cima. Mantenha os cotovelos junto ao corpo."
+  },
+  "stepsPt": [
+   "Segure a barra na polia alta com as palmas para cima, cotovelos dobrados e junto ao corpo.",
+   "Empurre a barra para baixo até esticar os braços, movendo só os antebraços.",
+   "Deixe subir devagar até o início."
+  ]
+ },
+ "face-pull": {
+  "description": {
+   "en": "Pull the rope towards your face with your elbows high, opening the ends to the sides.",
+   "pt": "Puxe a corda em direção ao rosto com os cotovelos altos, abrindo as pontas para os lados."
+  },
+  "stepsPt": [
+   "Deixe a polia na altura do rosto ou um pouco acima e segure a corda com as duas mãos.",
+   "Puxe em direção ao rosto, abrindo as mãos e mantendo os cotovelos altos.",
+   "Junte as escápulas e volte devagar."
+  ]
+ },
+ "rope-overhead-triceps-extension": {
+  "description": {
+   "en": "Facing away from the pulley, straighten your arms to take the rope from behind your head to in front of you.",
+   "pt": "De costas para a polia, estique os braços para levar a corda de trás da cabeça para a frente."
+  },
+  "stepsPt": [
+   "De costas para a polia, um pé à frente, segure a corda atrás da cabeça com os cotovelos dobrados.",
+   "Estique os braços para a frente e para cima, sem mover a parte de cima dos braços.",
+   "Dobre os cotovelos devagar e volte para trás da cabeça."
+  ]
+ },
+ "v-bar-pulldown": {
+  "description": {
+   "en": "A pulldown with the V handle, palms facing each other and hands close together.",
+   "pt": "Puxada com o triângulo, com as palmas viradas uma para a outra e as mãos próximas."
+  },
+  "stepsPt": [
+   "Sente com as coxas presas no apoio e segure o triângulo, palmas uma para a outra.",
+   "Puxe até a parte alta do peito, levando os cotovelos para baixo e para trás.",
+   "Deixe subir devagar até esticar os braços."
+  ]
+ },
+ "hanging-leg-raise": {
+  "description": {
+   "en": "Hang from a bar and raise your legs in front of you without swinging.",
+   "pt": "Pendurado na barra, suba as pernas à frente sem balançar o corpo."
+  },
+  "stepsPt": [
+   "Pendure-se na barra com os braços esticados e as pernas juntas.",
+   "Suba as pernas à frente até as coxas chegarem pelo menos à altura do quadril, sem balançar.",
+   "Desça devagar até o início."
+  ]
+ },
+ "dips": {
+  "description": {
+   "en": "Support yourself on the parallel bars, bend your elbows to lower your body and push back up.",
+   "pt": "Apoiado nas paralelas, dobre os cotovelos para descer o corpo e empurre de volta."
+  },
+  "stepsPt": [
+   "Apoie-se nas barras paralelas com os braços esticados.",
+   "Dobre os cotovelos e desça o corpo até os braços ficarem quase paralelos ao chão.",
+   "Empurre de volta até esticar os braços."
+  ]
+ },
+ "sit-up": {
+  "description": {
+   "en": "From lying down with your knees bent, bring your whole trunk up to your thighs.",
+   "pt": "Deitado com os joelhos dobrados, suba o tronco inteiro até perto das coxas."
+  },
+  "stepsPt": [
+   "Deite de costas, joelhos dobrados, pés no chão e mãos ao lado da cabeça.",
+   "Contraia o abdômen e suba o tronco em direção às coxas, sem puxar o pescoço.",
+   "Desça devagar até encostar as costas no chão."
+  ]
+ },
+ "push-ups-wide": {
+  "description": {
+   "en": "A push-up with your hands wider than your shoulders, which puts more of the work on the chest.",
+   "pt": "Flexão com as mãos mais afastadas que os ombros, o que exige mais do peito."
+  },
+  "stepsPt": [
+   "Apoie as mãos no chão além da largura dos ombros, corpo reto da cabeça aos calcanhares.",
+   "Dobre os cotovelos e desça o peito até quase tocar o chão.",
+   "Empurre de volta sem deixar o quadril cair."
+  ]
+ },
+ "push-ups-close-grip": {
+  "description": {
+   "en": "A push-up with your hands close together, which puts more of the work on the triceps.",
+   "pt": "Flexão com as mãos próximas, o que exige mais do tríceps."
+  },
+  "stepsPt": [
+   "Apoie as mãos próximas uma da outra, embaixo do peito, com o corpo reto.",
+   "Desça o peito em direção às mãos, com os cotovelos perto do corpo.",
+   "Empurre de volta até esticar os braços."
+  ]
+ },
+ "push-ups-feet-elevated": {
+  "description": {
+   "en": "A push-up with your feet on a bench. It is harder than the one on the floor.",
+   "pt": "Flexão com os pés apoiados no banco. É mais difícil que a feita no chão."
+  },
+  "stepsPt": [
+   "Apoie os pés em um banco e as mãos no chão, um pouco além da largura dos ombros.",
+   "Desça o peito até quase tocar o chão, com o corpo reto.",
+   "Empurre de volta até esticar os braços."
+  ]
+ },
+ "incline-push-up": {
+  "description": {
+   "en": "A push-up with your hands on a bench. It is easier than the one on the floor.",
+   "pt": "Flexão com as mãos apoiadas no banco. É mais fácil que a feita no chão."
+  },
+  "stepsPt": [
+   "Apoie as mãos na borda de um banco e afaste os pés até o corpo ficar reto.",
+   "Dobre os cotovelos e desça o peito até o banco.",
+   "Empurre de volta até esticar os braços."
+  ]
+ },
+ "smith-machine-squat": {
+  "description": {
+   "en": "A squat on the Smith machine, where rails guide the bar straight up and down.",
+   "pt": "Agachamento no Smith, onde trilhos guiam a barra para cima e para baixo."
+  },
+  "stepsPt": [
+   "Fique sob a barra, apoiada na parte alta das costas, pés um pouco à frente, e destrave.",
+   "Dobre quadril e joelhos até as coxas ficarem quase paralelas ao chão.",
+   "Empurre o chão e fique em pé."
+  ]
+ },
+ "smith-machine-bench-press": {
+  "description": {
+   "en": "A flat bench press on the Smith machine, with the bar guided by rails.",
+   "pt": "Supino no banco reto feito no Smith, com a barra guiada por trilhos."
+  },
+  "stepsPt": [
+   "Deite no banco com a barra acima do meio do peito e segure além da largura dos ombros.",
+   "Destrave a barra e desça com controle até o peito.",
+   "Empurre de volta até esticar os braços."
+  ]
+ },
+ "smith-machine-shoulder-press": {
+  "description": {
+   "en": "Press the guided bar from shoulder height to above your head.",
+   "pt": "Empurre a barra guiada da altura dos ombros até acima da cabeça."
+  },
+  "stepsPt": [
+   "Sente com as costas no banco e segure a barra na altura dos ombros, mãos além da largura deles.",
+   "Empurre a barra para cima até esticar os braços.",
+   "Desça devagar até a altura dos ombros."
+  ]
+ },
+ "hack-squat": {
+  "description": {
+   "en": "Squat on the sled machine with your back and shoulders against the pads.",
+   "pt": "Agache na máquina com as costas e os ombros apoiados no encosto."
+  },
+  "stepsPt": [
+   "Encoste as costas no apoio, ombros sob os suportes e pés na plataforma.",
+   "Destrave e dobre os joelhos até as coxas ficarem quase paralelas à plataforma.",
+   "Empurre com os pés para subir, sem travar os joelhos."
+  ]
+ },
+ "machine-chest-press": {
+  "description": {
+   "en": "Sitting on the machine, push the handles forward until your arms are straight and return slowly.",
+   "pt": "Sentado na máquina, empurre as alças para a frente até esticar os braços e volte devagar."
+  },
+  "stepsPt": [
+   "Sente com as costas no apoio e segure as alças na altura do peito.",
+   "Empurre as alças para a frente até quase esticar os braços.",
+   "Volte devagar até as mãos ficarem ao lado do peito."
+  ]
+ },
+ "machine-shoulder-press": {
+  "description": {
+   "en": "Sitting on the machine, push the handles above your head and lower them slowly.",
+   "pt": "Sentado na máquina, empurre as alças acima da cabeça e desça devagar."
+  },
+  "stepsPt": [
+   "Sente com as costas no apoio e segure as alças na altura dos ombros.",
+   "Empurre as alças para cima até quase esticar os braços.",
+   "Desça devagar até a altura dos ombros."
+  ]
+ },
+ "arnold-press": {
+  "description": {
+   "en": "A dumbbell press that starts with your palms facing you and turns them forward on the way up.",
+   "pt": "Desenvolvimento com halteres que começa com as palmas viradas para você e gira para a frente na subida."
+  },
+  "stepsPt": [
+   "Sente com os halteres na frente dos ombros, palmas para você.",
+   "Empurre para cima abrindo os cotovelos e girando as palmas para a frente.",
+   "Faça o caminho inverso devagar até as palmas voltarem para você."
+  ]
+ },
+ "decline-barbell-bench-press": {
+  "description": {
+   "en": "A bench press with your head lower than your hips, with more work for the lower chest.",
+   "pt": "Supino com a cabeça mais baixa que o quadril, com mais trabalho para a parte de baixo do peito."
+  },
+  "stepsPt": [
+   "Deite no banco declinado com os pés presos e segure a barra um pouco além da largura dos ombros.",
+   "Desça a barra com controle até a parte baixa do peito.",
+   "Empurre de volta até esticar os braços."
+  ]
+ },
+ "t-bar-row": {
+  "description": {
+   "en": "Leaning forward, pull the loaded end of the bar towards your chest and lower it slowly.",
+   "pt": "Com o tronco inclinado, puxe a ponta carregada da barra em direção ao peito e desça devagar."
+  },
+  "stepsPt": [
+   "Fique sobre a barra, dobre um pouco os joelhos, incline o tronco com as costas retas e segure o pegador.",
+   "Puxe o peso em direção ao tronco, levando os cotovelos para trás.",
+   "Desça devagar até esticar os braços."
+  ]
+ },
+ "hyperextension": {
+  "description": {
+   "en": "With your hips on the pad, lower your trunk and raise it until your body is straight.",
+   "pt": "Com o quadril no apoio, desça o tronco e suba até o corpo ficar reto."
+  },
+  "stepsPt": [
+   "Prenda os pés, apoie as coxas na almofada e cruze os braços sobre o peito.",
+   "Dobre o quadril e desça o tronco com as costas retas.",
+   "Suba até o corpo ficar em linha reta, sem arquear as costas."
+  ]
+ },
+ "russian-twist": {
+  "description": {
+   "en": "Sitting with your trunk leaning back, turn it from one side to the other.",
+   "pt": "Sentado com o tronco inclinado para trás, gire de um lado para o outro."
+  },
+  "stepsPt": [
+   "Sente no chão com os joelhos dobrados e incline o tronco para trás, com as costas retas.",
+   "Junte as mãos à frente do peito e gire o tronco para um lado.",
+   "Volte ao centro e gire para o outro lado, sem pressa."
+  ]
+ },
+ "cable-crunch": {
+  "description": {
+   "en": "Kneeling in front of the pulley, curl your trunk down against the weight of the cable.",
+   "pt": "De joelhos na frente da polia, enrole o tronco para baixo contra o peso do cabo."
+  },
+  "stepsPt": [
+   "Ajoelhe de frente para a polia alta e segure a corda ao lado da cabeça.",
+   "Contraia o abdômen e enrole o tronco para baixo, levando os cotovelos em direção às coxas.",
+   "Suba devagar, sem deixar o peso puxar você."
+  ]
+ },
+ "cable-hammer-curl": {
+  "description": {
+   "en": "A curl on the low pulley with the rope, palms facing each other.",
+   "pt": "Rosca na polia baixa com a corda e as palmas viradas uma para a outra."
+  },
+  "stepsPt": [
+   "De frente para a polia baixa, segure a corda com as palmas uma para a outra.",
+   "Dobre os cotovelos e leve a corda até os ombros, com os cotovelos junto ao corpo.",
+   "Desça devagar até esticar os braços."
+  ]
+ },
+ "close-grip-ez-bar-curl": {
+  "description": {
+   "en": "An EZ bar curl holding the inner part of the bar, with your hands close together.",
+   "pt": "Rosca com a barra W segurando na parte de dentro, com as mãos próximas."
+  },
+  "stepsPt": [
+   "Em pé, segure a barra W pela parte interna, palmas para cima.",
+   "Dobre os cotovelos e suba a barra até os ombros, sem mover a parte de cima dos braços.",
+   "Desça devagar até esticar os braços."
+  ]
+ },
+ "drag-curl": {
+  "description": {
+   "en": "A curl where the bar slides up close to your body while your elbows move back.",
+   "pt": "Rosca em que a barra sobe rente ao corpo enquanto os cotovelos vão para trás."
+  },
+  "stepsPt": [
+   "Em pé, segure a barra encostada nas coxas, palmas para a frente.",
+   "Suba a barra rente ao corpo, levando os cotovelos para trás.",
+   "Desça devagar pelo mesmo caminho."
+  ]
+ },
+ "behind-the-back-barbell-shrug": {
+  "description": {
+   "en": "A shrug with the bar held behind your body. Lift your shoulders and lower them slowly.",
+   "pt": "Encolhimento com a barra atrás do corpo. Suba os ombros e desça devagar."
+  },
+  "stepsPt": [
+   "Em pé, segure a barra atrás do corpo com os braços esticados.",
+   "Suba os ombros em direção às orelhas, sem dobrar os cotovelos.",
+   "Segure um instante e desça devagar."
+  ]
+ },
+ "wide-stance-barbell-squat": {
+  "description": {
+   "en": "A barbell squat with your feet wider than your shoulders, which brings in more of the inner thighs.",
+   "pt": "Agachamento com barra e os pés mais afastados que os ombros, o que usa mais a parte interna das coxas."
+  },
+  "stepsPt": [
+   "Apoie a barra na parte alta das costas, pés além da largura dos ombros e pontas para fora.",
+   "Desça o quadril com os joelhos na direção das pontas dos pés e o peito aberto.",
+   "Empurre o chão e fique em pé."
+  ]
+ },
+ "box-squat": {
+  "description": {
+   "en": "Squat back until you sit on a box, then stand up. The box sets the same depth every time.",
+   "pt": "Agache para trás até sentar no caixote e levante. Ele marca a mesma profundidade em toda repetição."
+  },
+  "stepsPt": [
+   "Fique na frente de um caixote com a barra na parte alta das costas.",
+   "Leve o quadril para trás e desça com controle até sentar no caixote.",
+   "Mantenha o tronco firme e empurre o chão para ficar em pé."
+  ]
+ },
+ "seated-barbell-military-press": {
+  "description": {
+   "en": "Sitting down, press the bar from your shoulders to above your head.",
+   "pt": "Sentado, empurre a barra dos ombros até acima da cabeça."
+  },
+  "stepsPt": [
+   "Sente com as costas no banco e segure a barra na frente dos ombros.",
+   "Empurre a barra para cima até esticar os braços acima da cabeça.",
+   "Desça devagar até os ombros."
+  ]
+ },
+ "behind-the-neck-press": {
+  "description": {
+   "en": "Press the bar up from behind your neck. It asks for a lot of shoulder mobility, so start light.",
+   "pt": "Empurre a barra para cima a partir da nuca. Exige bastante mobilidade nos ombros, então comece leve."
+  },
+  "stepsPt": [
+   "Em pé, com a barra atrás da nuca, mãos além da largura dos ombros.",
+   "Empurre a barra para cima até esticar os braços.",
+   "Desça devagar por trás da cabeça, só até onde os ombros permitirem sem dor."
+  ]
+ },
+ "barbell-floor-press": {
+  "description": {
+   "en": "A bench press done on the floor. The ground stops your elbows, so the movement is shorter.",
+   "pt": "Supino feito no chão. O chão para os cotovelos, então o movimento é mais curto."
+  },
+  "stepsPt": [
+   "Deite no chão com os joelhos dobrados e segure a barra acima do peito, braços esticados.",
+   "Desça a barra até os braços encostarem no chão.",
+   "Pare um instante e empurre de volta."
+  ]
+ },
+ "standing-barbell-triceps-extension": {
+  "description": {
+   "en": "Standing with the bar above your head, bend your elbows to lower it behind you and straighten them again.",
+   "pt": "Em pé com a barra acima da cabeça, dobre os cotovelos para descer atrás da cabeça e estique de novo."
+  },
+  "stepsPt": [
+   "Em pé, segure a barra acima da cabeça com os braços esticados.",
+   "Dobre os cotovelos e desça a barra atrás da cabeça, sem mover a parte de cima dos braços.",
+   "Estique os braços e suba a barra de novo."
+  ]
+ },
+ "dumbbell-floor-press": {
+  "description": {
+   "en": "Lying on the floor, press two dumbbells up until your arms are straight. Your elbows stop at the ground.",
+   "pt": "Deitado no chão, empurre dois halteres até esticar os braços. Os cotovelos param no chão."
+  },
+  "stepsPt": [
+   "Deite no chão com os joelhos dobrados e os halteres acima do peito, braços esticados.",
+   "Desça os halteres até os braços encostarem no chão.",
+   "Pare um instante e empurre de volta."
+  ]
+ },
+ "alternate-hammer-curl": {
+  "description": {
+   "en": "A hammer curl with one arm at a time, palms facing in.",
+   "pt": "Rosca martelo com um braço de cada vez e as palmas viradas para dentro."
+  },
+  "stepsPt": [
+   "Em pé, segure um halter em cada mão, palmas voltadas para o corpo.",
+   "Suba um halter até o ombro, sem girar a mão.",
+   "Desça devagar e repita com o outro braço."
+  ]
+ },
+ "cross-body-hammer-curl": {
+  "description": {
+   "en": "A hammer curl that brings each dumbbell across your body towards the opposite shoulder.",
+   "pt": "Rosca martelo que leva cada halter na diagonal, em direção ao ombro oposto."
+  },
+  "stepsPt": [
+   "Em pé, segure um halter em cada mão, palmas voltadas para o corpo.",
+   "Suba um halter cruzando na frente do corpo, em direção ao ombro oposto.",
+   "Desça devagar e repita com o outro braço."
+  ]
+ },
+ "dumbbell-reverse-curl": {
+  "description": {
+   "en": "A dumbbell curl with your palms facing down, which works the forearms harder.",
+   "pt": "Rosca com halteres e as palmas viradas para baixo, o que exige mais dos antebraços."
+  },
+  "stepsPt": [
+   "Em pé, segure os halteres na frente das coxas, palmas para baixo.",
+   "Dobre os cotovelos e suba os halteres até os ombros, com os punhos retos.",
+   "Desça devagar até esticar os braços."
+  ]
+ },
+ "alternate-dumbbell-front-raise": {
+  "description": {
+   "en": "Raise one dumbbell at a time in front of you to shoulder height.",
+   "pt": "Suba um halter de cada vez à frente do corpo até a altura dos ombros."
+  },
+  "stepsPt": [
+   "Em pé, segure os halteres na frente das coxas, palmas para você.",
+   "Suba um braço à frente até a altura do ombro, cotovelo levemente dobrado.",
+   "Desça devagar e repita com o outro braço."
+  ]
+ },
+ "seated-bent-over-rear-delt-raise": {
+  "description": {
+   "en": "Sitting and leaning forward, open your arms out to the sides to work the back of the shoulders.",
+   "pt": "Sentado e com o tronco inclinado à frente, abra os braços para os lados para trabalhar a parte de trás dos ombros."
+  },
+  "stepsPt": [
+   "Sente na ponta do banco, incline o tronco com as costas retas e segure os halteres embaixo.",
+   "Abra os braços para os lados até a altura dos ombros, cotovelos levemente dobrados.",
+   "Desça devagar até o início."
+  ]
+ },
+ "hammer-grip-incline-dumbbell-press": {
+  "description": {
+   "en": "An incline dumbbell press with your palms facing each other.",
+   "pt": "Supino com halteres no banco inclinado e as palmas viradas uma para a outra."
+  },
+  "stepsPt": [
+   "Encoste no banco inclinado com os halteres acima do peito, palmas uma para a outra.",
+   "Desça os halteres até os lados do peito.",
+   "Empurre de volta até esticar os braços."
+  ]
+ },
+ "lying-dumbbell-triceps-extension": {
+  "description": {
+   "en": "Lying on the bench, bend your elbows to lower the dumbbells beside your head and straighten them again.",
+   "pt": "Deitado no banco, dobre os cotovelos para descer os halteres ao lado da cabeça e estique de novo."
+  },
+  "stepsPt": [
+   "Deite no banco com os halteres acima do peito, braços esticados e palmas uma para a outra.",
+   "Dobre os cotovelos e desça os halteres ao lado da cabeça, sem mover a parte de cima dos braços.",
+   "Estique os braços para voltar."
+  ]
+ },
+ "palms-in-dumbbell-press": {
+  "description": {
+   "en": "A standing dumbbell press with your palms facing each other.",
+   "pt": "Desenvolvimento em pé com halteres e as palmas viradas uma para a outra."
+  },
+  "stepsPt": [
+   "Em pé, segure os halteres na altura dos ombros, palmas uma para a outra.",
+   "Empurre para cima até esticar os braços, sem arquear as costas.",
+   "Desça devagar até os ombros."
+  ]
+ },
+ "dumbbell-rear-lunge": {
+  "description": {
+   "en": "A lunge that steps backwards instead of forwards, with a dumbbell in each hand.",
+   "pt": "Afundo com o passo para trás em vez de para a frente, com um halter em cada mão."
+  },
+  "stepsPt": [
+   "Em pé, segure um halter em cada mão, braços ao lado do corpo.",
+   "Dê um passo longo para trás e desça até o joelho de trás quase tocar o chão.",
+   "Empurre com o pé da frente para voltar. Termine a série e troque de perna."
+  ]
+ },
+ "smith-machine-bent-over-row": {
+  "description": {
+   "en": "A bent-over row on the Smith machine, with the bar guided by rails.",
+   "pt": "Remada com o tronco inclinado feita no Smith, com a barra guiada por trilhos."
+  },
+  "stepsPt": [
+   "Segure a barra com as palmas para baixo, dobre um pouco os joelhos e incline o tronco com as costas retas.",
+   "Puxe a barra até o tronco, levando os cotovelos para trás.",
+   "Desça devagar até esticar os braços."
+  ]
+ },
+ "smith-machine-stiff-legged-deadlift": {
+  "description": {
+   "en": "Bend at the hips with nearly straight legs while the Smith machine guides the bar.",
+   "pt": "Dobre o quadril com as pernas quase retas enquanto o Smith guia a barra."
+  },
+  "stepsPt": [
+   "Em pé, com a barra na frente das coxas e joelhos levemente dobrados.",
+   "Leve o quadril para trás e desça a barra rente às pernas, com as costas retas.",
+   "Volte empurrando o quadril para a frente."
+  ]
+ },
+ "smith-machine-upright-row": {
+  "description": {
+   "en": "Pull the guided bar up along the front of your body, with your elbows leading.",
+   "pt": "Puxe a barra guiada para cima rente à frente do corpo, guiando pelos cotovelos."
+  },
+  "stepsPt": [
+   "Em pé, segure a barra na frente das coxas, palmas para você.",
+   "Puxe a barra rente ao corpo até a altura do peito, subindo os cotovelos.",
+   "Desça devagar até esticar os braços."
+  ]
+ },
+ "smith-machine-calf-raise": {
+  "description": {
+   "en": "With the guided bar on your shoulders, rise onto the balls of your feet and lower slowly.",
+   "pt": "Com a barra guiada nos ombros, suba na ponta dos pés e desça devagar."
+  },
+  "stepsPt": [
+   "Apoie a parte da frente dos pés em um degrau sob a barra e a barra na parte alta das costas, calcanhares baixos.",
+   "Suba os calcanhares o máximo que puder, com os joelhos esticados.",
+   "Segure um instante e desça devagar."
+  ]
+ },
+ "smith-machine-incline-bench-press": {
+  "description": {
+   "en": "An incline bench press on the Smith machine, with more work for the upper chest.",
+   "pt": "Supino no banco inclinado feito no Smith, com mais trabalho para a parte de cima do peito."
+  },
+  "stepsPt": [
+   "Encoste no banco inclinado com a barra acima da parte alta do peito, mãos além da largura dos ombros.",
+   "Destrave a barra e desça com controle até a parte alta do peito.",
+   "Empurre de volta até esticar os braços."
+  ]
+ },
+ "smith-machine-close-grip-bench-press": {
+  "description": {
+   "en": "A close-grip bench press on the Smith machine, aimed at the triceps.",
+   "pt": "Supino com as mãos próximas feito no Smith, com foco no tríceps."
+  },
+  "stepsPt": [
+   "Deite no banco e segure a barra mais ou menos na largura dos ombros.",
+   "Desça a barra até o peito com os cotovelos perto do corpo.",
+   "Empurre de volta até esticar os braços."
+  ]
+ },
+ "cable-upright-row": {
+  "description": {
+   "en": "Pull the bar of the low pulley up along your body, with your elbows leading.",
+   "pt": "Puxe a barra da polia baixa para cima rente ao corpo, guiando pelos cotovelos."
+  },
+  "stepsPt": [
+   "De frente para a polia baixa, segure a barra na frente das coxas, palmas para você.",
+   "Puxe a barra rente ao corpo até a altura do peito, subindo os cotovelos.",
+   "Desça devagar até esticar os braços."
+  ]
+ },
+ "cable-shrug": {
+  "description": {
+   "en": "Hold the bar of the low pulley with straight arms and lift your shoulders towards your ears.",
+   "pt": "Segure a barra da polia baixa com os braços retos e suba os ombros em direção às orelhas."
+  },
+  "stepsPt": [
+   "De frente para a polia baixa, segure a barra com os braços esticados.",
+   "Suba os ombros em direção às orelhas, sem dobrar os cotovelos.",
+   "Segure um instante e desça devagar."
+  ]
+ },
+ "rope-straight-arm-pulldown": {
+  "description": {
+   "en": "With nearly straight arms, pull the rope down in an arc from above to your thighs.",
+   "pt": "Com os braços quase retos, puxe a corda em arco do alto até as coxas."
+  },
+  "stepsPt": [
+   "De frente para a polia alta, segure a corda com os braços esticados e incline um pouco o tronco.",
+   "Puxe a corda em arco até as coxas, com os braços quase esticados.",
+   "Deixe subir devagar até o início."
+  ]
+ },
+ "scapular-pull-up": {
+  "description": {
+   "en": "Hanging from the bar with straight arms, lift your body a little by pulling only your shoulder blades down.",
+   "pt": "Pendurado na barra com os braços retos, suba um pouco o corpo só puxando as escápulas para baixo."
+  },
+  "stepsPt": [
+   "Pendure-se na barra com os braços esticados e as palmas para a frente.",
+   "Sem dobrar os cotovelos, puxe os ombros para baixo e para trás e suba um pouco o corpo.",
+   "Segure um instante e desça devagar."
+  ]
+ },
+ "air-bike": {
+  "description": {
+   "en": "On your back, bring one elbow towards the opposite knee and switch sides, as if pedalling.",
+   "pt": "De costas, leve um cotovelo em direção ao joelho oposto e troque de lado, como se pedalasse."
+  },
+  "stepsPt": [
+   "Deite de costas com as mãos ao lado da cabeça, ombros fora do chão e joelhos dobrados.",
+   "Leve um joelho em direção ao cotovelo oposto enquanto estica a outra perna.",
+   "Troque de lado em ritmo constante, sem puxar o pescoço."
+  ]
+ },
+ "jackknife-sit-up": {
+  "description": {
+   "en": "From lying flat, raise your arms and legs at the same time until they meet above your body.",
+   "pt": "Deitado e esticado, suba braços e pernas ao mesmo tempo até se encontrarem acima do corpo."
+  },
+  "stepsPt": [
+   "Deite de costas com os braços esticados atrás da cabeça e as pernas retas.",
+   "Suba tronco e pernas ao mesmo tempo e leve as mãos em direção aos pés.",
+   "Desça devagar até o corpo ficar esticado de novo."
+  ]
+ },
+ "flat-bench-leg-raise": {
+  "description": {
+   "en": "Lying on a flat bench, raise your legs until they point up and lower them slowly to the height of the bench.",
+   "pt": "Deitado no banco reto, suba as pernas até apontarem para cima e desça devagar até a altura do banco."
+  },
+  "stepsPt": [
+   "Deite no banco com as pernas esticadas para fora dele, segurando no banco.",
+   "Suba as pernas até apontarem para o teto.",
+   "Desça devagar, sem arquear a lombar."
+  ]
+ },
+ "concentration-curl": {
+  "description": {
+   "en": "Sitting with your elbow against your inner thigh, curl one dumbbell without moving your upper arm.",
+   "pt": "Sentado com o cotovelo apoiado na parte interna da coxa, faça a rosca com um halter sem mexer o braço."
+  },
+  "stepsPt": [
+   "Sente no banco com as pernas afastadas e apoie o braço na parte de dentro da coxa, com o halter na mão.",
+   "Dobre o cotovelo e suba o halter em direção ao ombro.",
+   "Desça devagar até esticar o braço. Termine a série e troque de braço."
+  ]
+ },
+ "prone-incline-dumbbell-curl": {
+  "description": {
+   "en": "A curl with your chest resting on an incline bench and your arms hanging straight down.",
+   "pt": "Rosca com o peito apoiado no banco inclinado e os braços soltos para baixo."
+  },
+  "stepsPt": [
+   "Apoie o peito no banco inclinado, braços soltos e palmas para a frente.",
+   "Dobre os cotovelos e suba os halteres, sem mover a parte de cima dos braços.",
+   "Desça devagar até esticar os braços."
+  ]
+ },
+ "chest-supported-dumbbell-row": {
+  "description": {
+   "en": "A dumbbell row with your chest on an incline bench, so your lower back does not have to hold you.",
+   "pt": "Remada com halteres e o peito apoiado no banco inclinado, para a lombar não ter que segurar o corpo."
+  },
+  "stepsPt": [
+   "Apoie o peito no banco inclinado, braços soltos com um halter em cada mão.",
+   "Puxe os halteres até os lados do tronco, levando os cotovelos para trás.",
+   "Desça devagar até esticar os braços."
+  ]
+ },
+ "chest-supported-rear-delt-raise": {
+  "description": {
+   "en": "With your chest on an incline bench, open your arms to the sides to work the back of the shoulders.",
+   "pt": "Com o peito apoiado no banco inclinado, abra os braços para os lados para trabalhar a parte de trás dos ombros."
+  },
+  "stepsPt": [
+   "Apoie o peito no banco inclinado, braços soltos e cotovelos levemente dobrados.",
+   "Abra os braços para os lados até a altura dos ombros.",
+   "Desça devagar até o início."
+  ]
+ },
+ "seated-barbell-wrist-curl": {
+  "description": {
+   "en": "Sitting with your forearms on your thighs, move the bar up and down using only your wrists.",
+   "pt": "Sentado com os antebraços nas coxas, suba e desça a barra só com os punhos."
+  },
+  "stepsPt": [
+   "Sente com os antebraços sobre as coxas e segure a barra com as palmas para cima, punhos além dos joelhos.",
+   "Deixe a barra descer dobrando os punhos para trás.",
+   "Suba os punhos o máximo que puder, sem mover os antebraços."
+  ]
+ },
+ "low-cable-crossover": {
+  "description": {
+   "en": "From the low pulleys, bring the handles up and together in front of your chest.",
+   "pt": "A partir das polias baixas, suba as alças e junte na frente do peito."
+  },
+  "stepsPt": [
+   "Fique entre as polias baixas com uma alça em cada mão, um pé à frente e braços para baixo.",
+   "Suba as mãos em arco até se encontrarem na frente do peito.",
+   "Desça devagar até o início, cotovelos levemente dobrados."
+  ]
+ },
+ "overhead-cable-curl": {
+  "description": {
+   "en": "With your arms open at shoulder height, curl the handles of the high pulleys towards your head.",
+   "pt": "Com os braços abertos na altura dos ombros, puxe as alças das polias altas em direção à cabeça."
+  },
+  "stepsPt": [
+   "Fique entre as polias altas com uma alça em cada mão, braços abertos e palmas para cima.",
+   "Dobre os cotovelos e leve as mãos ao lado da cabeça, sem mover a parte de cima dos braços.",
+   "Estique os braços devagar."
+  ]
+ },
+ "cable-rear-delt-fly": {
+  "description": {
+   "en": "Open your arms against the cables to work the back of the shoulders, elbows slightly bent.",
+   "pt": "Abra os braços contra os cabos para trabalhar a parte de trás dos ombros, com os cotovelos levemente dobrados."
+  },
+  "stepsPt": [
+   "Fique entre as polias e cruze os cabos: mão esquerda no cabo direito e mão direita no esquerdo.",
+   "Abra os braços para os lados na altura dos ombros, cotovelos levemente dobrados.",
+   "Volte devagar até as mãos cruzarem à sua frente."
+  ]
+ },
+ "standing-cable-chest-press": {
+  "description": {
+   "en": "Standing with your back to the pulleys, push the handles forward until your arms are straight.",
+   "pt": "Em pé e de costas para as polias, empurre as alças para a frente até esticar os braços."
+  },
+  "stepsPt": [
+   "De costas para as polias, um pé à frente, segure as alças na altura do peito.",
+   "Empurre as alças para a frente até quase esticar os braços.",
+   "Volte devagar até as mãos ficarem ao lado do peito."
+  ]
+ },
+ "cable-wood-chop": {
+  "description": {
+   "en": "Pull the cable diagonally across your body by turning your trunk, as if chopping wood.",
+   "pt": "Puxe o cabo na diagonal do corpo girando o tronco, como se cortasse lenha."
+  },
+  "stepsPt": [
+   "Deixe a polia no alto e fique de lado para ela. Segure o puxador com as duas mãos, braços quase esticados.",
+   "Puxe em diagonal até o joelho oposto, girando o tronco e o quadril.",
+   "Volte devagar, com controle. Termine a série e troque de lado."
+  ]
+ },
+ "pallof-press": {
+  "description": {
+   "en": "Standing side-on to the pulley, push the handle forward and do not let the cable turn your trunk.",
+   "pt": "De lado para a polia, empurre a alça para a frente sem deixar o cabo girar o tronco."
+  },
+  "stepsPt": [
+   "De lado para a polia, segure a alça com as duas mãos junto ao peito.",
+   "Empurre as mãos para a frente sem deixar o cabo girar o tronco.",
+   "Segure um instante e volte. Termine a série e troque de lado."
+  ]
+ },
+ "inverted-row": {
+  "description": {
+   "en": "Hanging under a low bar with your body straight, pull your chest up to it.",
+   "pt": "Pendurado embaixo de uma barra baixa e com o corpo reto, puxe o peito até ela."
+  },
+  "stepsPt": [
+   "Pendure-se embaixo de uma barra baixa, braços esticados, calcanhares no chão e corpo alinhado.",
+   "Puxe o peito até a barra, levando os cotovelos para trás.",
+   "Desça devagar até esticar os braços."
+  ]
+ },
+ "ab-roller": {
+  "description": {
+   "en": "On your knees, roll the wheel forward and pull it back without letting your lower back sag.",
+   "pt": "De joelhos, role a roda para a frente e volte sem deixar a lombar afundar."
+  },
+  "stepsPt": [
+   "Ajoelhe no chão e segure a roda embaixo dos ombros.",
+   "Role para a frente com o abdômen firme, até onde conseguir sem arquear as costas.",
+   "Puxe a roda de volta até o início."
+  ]
+ },
+ "decline-crunch": {
+  "description": {
+   "en": "A crunch on a decline bench, with your feet held in place and your head lower than your hips.",
+   "pt": "Abdominal no banco declinado, com os pés presos e a cabeça mais baixa que o quadril."
+  },
+  "stepsPt": [
+   "Deite no banco declinado com os pés presos e as mãos ao lado da cabeça.",
+   "Contraia o abdômen e tire os ombros do banco, sem puxar o pescoço.",
+   "Desça devagar até o início."
+  ]
+ },
+ "captains-chair-knee-raise": {
+  "description": {
+   "en": "Supported on your forearms, raise your knees towards your chest without swinging.",
+   "pt": "Apoiado nos antebraços, suba os joelhos em direção ao peito sem balançar."
+  },
+  "stepsPt": [
+   "Apoie os antebraços nas almofadas e as costas no encosto, pernas soltas.",
+   "Suba os joelhos até as coxas ficarem na altura do quadril ou acima.",
+   "Desça devagar, sem balançar."
+  ]
+ },
+ "glute-kickback": {
+  "description": {
+   "en": "On your hands and knees, push one leg back and up without arching your lower back.",
+   "pt": "De quatro apoios, leve uma perna para trás e para cima sem arquear a lombar."
+  },
+  "stepsPt": [
+   "Fique de quatro apoios, mãos embaixo dos ombros e joelhos embaixo do quadril.",
+   "Suba uma perna para trás com o joelho dobrado até a coxa alinhar com o tronco.",
+   "Desça devagar. Termine a série e troque de perna."
+  ]
+ },
+ "floor-glute-ham-raise": {
+  "description": {
+   "en": "Kneeling with your feet held, lower your body forward as slowly as you can and come back up.",
+   "pt": "De joelhos e com os pés presos, desça o corpo para a frente o mais devagar que der e volte."
+  },
+  "stepsPt": [
+   "Ajoelhe em um colchonete com os tornozelos presos e o corpo reto dos joelhos à cabeça.",
+   "Desça o corpo para a frente o mais devagar que puder, freando com a parte de trás das coxas.",
+   "Volte para cima, ajudando com as mãos no chão se precisar."
+  ]
+ },
+ "handstand-push-up": {
+  "description": {
+   "en": "Upside down on your hands, bend your elbows to lower your head and push back up. For advanced training.",
+   "pt": "De cabeça para baixo apoiado nas mãos, dobre os cotovelos para descer a cabeça e empurre de volta. É para quem já é avançado."
+  },
+  "stepsPt": [
+   "Faça uma parada de mão com os pés na parede, mãos um pouco além da largura dos ombros.",
+   "Dobre os cotovelos e desça devagar até a cabeça quase tocar o chão.",
+   "Empurre de volta até esticar os braços."
+  ]
+ },
+ "cable-glute-kickback": {
+  "description": {
+   "en": "With the cable on your ankle, push your leg back while your trunk stays still.",
+   "pt": "Com o cabo preso no tornozelo, leve a perna para trás sem mexer o tronco."
+  },
+  "stepsPt": [
+   "Prenda a polia baixa no tornozelo, fique de frente para o aparelho e segure nele.",
+   "Leve a perna para trás com o joelho quase esticado, sem arquear as costas.",
+   "Volte devagar. Termine a série e troque de perna."
+  ]
+ },
+ "cable-pull-through": {
+  "description": {
+   "en": "Facing away from the low pulley, hold the rope between your legs and push your hips forward to stand up.",
+   "pt": "De costas para a polia baixa, segure a corda entre as pernas e leve o quadril para a frente até ficar em pé."
+  },
+  "stepsPt": [
+   "De costas para a polia baixa, com a corda entre as pernas, leve o quadril para trás.",
+   "Empurre o quadril para a frente e fique em pé, contraindo os glúteos, com os braços esticados.",
+   "Leve o quadril para trás de novo, com as costas retas."
+  ]
+ },
+ "trap-bar-deadlift": {
+  "description": {
+   "en": "A deadlift standing inside the hexagonal bar, with your hands at your sides.",
+   "pt": "Levantamento terra feito dentro da barra hexagonal, com as mãos ao lado do corpo."
+  },
+  "stepsPt": [
+   "Fique dentro da barra, dobre quadril e joelhos e segure as alças laterais.",
+   "Com as costas retas, empurre o chão e fique em pé.",
+   "Desça a barra com controle, levando o quadril para trás e dobrando os joelhos."
+  ]
+ },
+ "zercher-squat": {
+  "description": {
+   "en": "Squat with the bar held in the crook of your elbows, close to your body.",
+   "pt": "Agache com a barra apoiada na dobra dos cotovelos, perto do corpo."
+  },
+  "stepsPt": [
+   "Segure a barra na dobra dos cotovelos, perto do corpo, pés na largura dos ombros.",
+   "Desça o quadril até as coxas ficarem quase paralelas ao chão, com o peito aberto.",
+   "Empurre o chão e fique em pé."
+  ]
+ },
+ "barbell-hack-squat": {
+  "description": {
+   "en": "Lift the bar from the floor behind your legs by pushing with your thighs until you stand up.",
+   "pt": "Levante a barra do chão por trás das pernas, fazendo força com as coxas até ficar em pé."
+  },
+  "stepsPt": [
+   "Em pé, segure a barra atrás das pernas com os braços esticados.",
+   "Dobre joelhos e quadril e desça a barra rente às pernas, com as costas retas.",
+   "Empurre o chão e fique em pé."
+  ]
+ },
+ "kettlebell-swing": {
+  "description": {
+   "en": "Swing the kettlebell with one arm by pushing your hips forward. The force comes from the hips, not the arm.",
+   "pt": "Balance o kettlebell com um braço levando o quadril para a frente. A força vem do quadril, não do braço."
+  },
+  "stepsPt": [
+   "Segure o kettlebell com uma mão, leve o quadril para trás e balance-o entre as pernas.",
+   "Empurre o quadril para a frente com força e deixe o kettlebell subir até a altura do peito.",
+   "Deixe-o voltar entre as pernas. Termine a série e troque de mão."
+  ]
+ },
+ "landmine-press": {
+  "description": {
+   "en": "Press the free end of an anchored bar up and forward from your shoulder.",
+   "pt": "Empurre a ponta livre de uma barra presa no chão para cima e para a frente, a partir do ombro."
+  },
+  "stepsPt": [
+   "De frente para a barra presa no chão, um pé à frente, segure a ponta com as duas mãos junto ao peito.",
+   "Empurre a barra para a frente e para cima até quase esticar os braços.",
+   "Desça devagar até o peito."
+  ]
+ },
+ "front-plate-raise": {
+  "description": {
+   "en": "Hold a weight plate with both hands and raise it in front of you to shoulder height.",
+   "pt": "Segure uma anilha com as duas mãos e suba à frente do corpo até a altura dos ombros."
+  },
+  "stepsPt": [
+   "Em pé, segure uma anilha pelos lados na frente das coxas.",
+   "Suba-a à sua frente até a altura dos ombros, cotovelos levemente dobrados.",
+   "Desça devagar, sem balançar o corpo."
+  ]
+ },
+ "burpee": {
+  "description": {
+   "en": "Go from standing to the floor and back up into a jump, in one continuous movement.",
+   "pt": "Vá da posição em pé até o chão e volte com um salto, em um movimento contínuo."
+  },
+  "stepsPt": [
+   "Em pé, agache e apoie as mãos no chão à sua frente.",
+   "Leve os pés para trás com um salto, até a posição de flexão, e faça uma flexão.",
+   "Traga os pés de volta para perto das mãos e salte para cima."
+  ]
+ },
+ "mountain-climber": {
+  "description": {
+   "en": "In a push-up position, bring one knee at a time towards your chest at a steady pace.",
+   "pt": "Na posição de flexão, traga um joelho de cada vez em direção ao peito em ritmo constante."
+  },
+  "stepsPt": [
+   "Comece na posição de flexão, com o corpo em linha reta.",
+   "Traga um joelho em direção ao peito.",
+   "Troque as pernas com rapidez e continue alternando, sem levantar o quadril."
+  ]
+ },
+ "bodyweight-walking-lunge": {
+  "description": {
+   "en": "Lunges that move forward, one leg after the other, using only your own weight.",
+   "pt": "Afundos andando para a frente, uma perna depois da outra, só com o peso do corpo."
+  },
+  "stepsPt": [
+   "Em pé, pés na largura do quadril e mãos na cintura.",
+   "Dê um passo longo à frente e desça até o joelho de trás quase tocar o chão, com o tronco ereto.",
+   "Empurre com o pé da frente, suba e já emende o próximo passo com a outra perna."
+  ]
+ },
+ "two-hand-kettlebell-swing": {
+  "description": {
+   "en": "Swing the kettlebell with both hands by pushing your hips forward. The arms only guide it.",
+   "pt": "Balance o kettlebell com as duas mãos levando o quadril para a frente. Os braços só guiam."
+  },
+  "stepsPt": [
+   "Fique com os pés um pouco mais abertos que os ombros e segure o kettlebell com as duas mãos.",
+   "Leve o quadril para trás, com as costas retas, e deixe o kettlebell passar entre as pernas.",
+   "Leve o quadril para a frente com força, até o peso subir à altura do peito, e deixe-o voltar para a próxima repetição."
+  ]
+ },
+ "bird-dog": {
+  "description": {
+   "en": "On your hands and knees, stretch out the opposite arm and leg while your trunk stays still.",
+   "pt": "De quatro apoios, estique o braço e a perna de lados opostos sem mexer o tronco."
+  },
+  "stepsPt": [
+   "Fique de quatro apoios, com as mãos embaixo dos ombros e os joelhos embaixo do quadril.",
+   "Estenda um braço à frente e a perna oposta para trás, até ficarem na altura do corpo.",
+   "Segure sem deixar o quadril girar, volte devagar e repita do outro lado."
+  ]
+ },
+ "incline-treadmill-walk": {
+  "description": {
+   "en": "Walk on a treadmill set at an incline. The slope asks more of the glutes and calves than flat ground.",
+   "pt": "Caminhe na esteira inclinada. A subida exige mais dos glúteos e das panturrilhas que o plano."
+  },
+  "stepsPt": [
+   "Ajuste a inclinação e um ritmo que você consiga manter sem segurar nas barras.",
+   "Caminhe com o tronco ereto, o peito aberto e os braços soltos.",
+   "Baixe a inclinação e reduza o ritmo aos poucos antes de parar."
+  ]
+ },
+ "copenhagen-plank": {
+  "description": {
+   "en": "A side plank with your top leg resting on a bench, which works the inner thigh.",
+   "pt": "Prancha lateral com a perna de cima apoiada no banco, o que trabalha a parte interna da coxa."
+  },
+  "stepsPt": [
+   "Deite de lado, com o antebraço no chão e o pé de cima apoiado em um banco.",
+   "Suba o quadril até o corpo ficar reto, apoiado no antebraço e na perna de cima.",
+   "Suba a perna de baixo em direção ao banco e segure, com o corpo alinhado. Troque de lado."
+  ]
+ },
+ "dumbbell-renegade-row": {
+  "description": {
+   "en": "In a push-up position on two dumbbells, row one at a time without turning your hips.",
+   "pt": "Na posição de flexão sobre dois halteres, puxe um de cada vez sem girar o quadril."
+  },
+  "stepsPt": [
+   "Fique na posição de flexão, com cada mão em um halter e os pés afastados.",
+   "Puxe um halter até a cintura sem girar o quadril.",
+   "Desça com controle e repita com o outro braço."
+  ]
+ },
+ "side-to-side-push-up": {
+  "description": {
+   "en": "A push-up where you step one hand out to the side before going down, then repeat on the other side.",
+   "pt": "Flexão em que você leva uma mão para o lado antes de descer e depois repete do outro lado."
+  },
+  "stepsPt": [
+   "Comece na posição de flexão, com as mãos embaixo dos ombros.",
+   "Leve uma mão para o lado e faça uma flexão.",
+   "Volte ao centro e repita do outro lado."
+  ]
+ },
+ "toe-walk": {
+  "description": {
+   "en": "Walk on the balls of your feet with your heels off the floor the whole time.",
+   "pt": "Caminhe na ponta dos pés, com os calcanhares fora do chão o tempo todo."
+  },
+  "stepsPt": [
+   "Fique ereto e suba na ponta dos pés.",
+   "Caminhe com passos curtos, sem encostar os calcanhares no chão.",
+   "Mantenha o corpo ereto e complete a distância ou o tempo com controle."
+  ]
+ },
+ "single-leg-balance": {
+  "description": {
+   "en": "Stand on one leg and keep your body steady. It trains the ankle and your balance.",
+   "pt": "Fique em uma perna só e mantenha o corpo firme. Treina o tornozelo e o equilíbrio."
+  },
+  "stepsPt": [
+   "Fique em uma perna só, com o joelho levemente dobrado, e suba o outro joelho até a altura do quadril.",
+   "Segure olhando para um ponto fixo, com o quadril nivelado.",
+   "Complete o tempo e troque de perna."
+  ]
+ },
+ "ankle-circles": {
+  "description": {
+   "en": "Sitting with one leg stretched out, draw slow circles with your foot in both directions.",
+   "pt": "Sentado com uma perna esticada, faça círculos devagar com o pé, nos dois sentidos."
+  },
+  "stepsPt": [
+   "Sente no chão com uma perna esticada e um rolinho embaixo desse tornozelo.",
+   "Faça círculos lentos e amplos com o pé, movendo só o tornozelo.",
+   "Repita o mesmo número no outro sentido e troque de perna."
+  ]
+ },
+ "ankle-plantar-flexion": {
+  "description": {
+   "en": "Sitting with one leg stretched out, point your foot away from you and bring it back slowly, moving only the ankle.",
+   "pt": "Sentado com uma perna esticada, aponte o pé para longe do corpo e volte devagar, mexendo só o tornozelo."
+  },
+  "stepsPt": [
+   "Sente no chão com uma perna esticada, um rolinho embaixo do tornozelo e os dedos apontando para cima.",
+   "Empurre o pé para a frente, como se pisasse em um pedal.",
+   "Volte devagar ao início. Termine a série e troque de perna."
+  ]
+ }
+}

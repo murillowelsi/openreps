@@ -9,6 +9,7 @@ test('data is complete and matches the JSON', () => {
   for (const e of exercises) {
     assert.match(e.id, /^[a-z0-9-]+$/)
     assert.ok(e.name.en && e.name.pt && e.primaryMuscles.length && e.instructions.en.length, e.id)
+    assert.ok(e.description.en && e.description.pt && e.instructions.pt.length && e.instructions.pt.every(Boolean), e.id)
   }
 })
 test('search ignores accents and applies filters', () => {

@@ -1,6 +1,8 @@
 export interface Exercise {
   id: string
   name: { en: string; pt: string }
+  /** one or two sentences about the exercise */
+  description: { en: string; pt: string }
   category: string
   equipment: string | null
   level: string
@@ -8,7 +10,8 @@ export interface Exercise {
   force: string | null
   primaryMuscles: string[]
   secondaryMuscles: string[]
-  instructions: { en: string[] }
+  /** steps. The Portuguese is a shorter version, so the two lists can differ in length. */
+  instructions: { en: string[]; pt: string[] }
   /** id in free-exercise-db, or null when the text is our own */
   sourceId: string | null
 }

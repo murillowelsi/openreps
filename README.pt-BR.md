@@ -26,7 +26,7 @@ Animações 3D de exercícios em loop, gratuitas e com dados organizados: 186 ex
 
 | Parte | Situação |
 |---|---|
-| Dados de 186 exercícios: nomes, músculos, equipamento, nível e instruções | Pronto |
+| Dados de 186 exercícios: nomes, descrições, músculos, equipamento, nível e instruções | Pronto |
 | Funções em JavaScript, com tipos para TypeScript e sem dependências | Pronto |
 | Animações em loop (WebP) e imagens paradas (PNG) | Pronto, todos os 186 |
 | Bonecos homem e mulher, com cor de destaque que você escolhe | Pronto, todos os 186 |
@@ -111,7 +111,8 @@ exercises.length // 186
 const squat = getExercise('barbell-squat')
 squat.name.pt // "Agachamento com barra"
 squat.primaryMuscles // ["quadriceps"]
-squat.instructions.en // lista de passos
+squat.description.pt // o que é o exercício
+squat.instructions.pt // lista de passos, também em .en
 
 // Busca em português ou inglês. Acentos e maiúsculas não importam.
 searchExercises('supino')
@@ -333,6 +334,10 @@ Para gerar o `activation.js` de novo, rode `node scripts/build-activation.js`. O
     "en": "Bird Dog",
     "pt": "Bird dog"
   },
+  "description": {
+    "en": "On your hands and knees, stretch out the opposite arm and leg while your trunk stays still.",
+    "pt": "De quatro apoios, estique o braço e a perna de lados opostos sem mexer o tronco."
+  },
   "category": "strength",
   "equipment": "body only",
   "level": "beginner",
@@ -350,6 +355,11 @@ Para gerar o `activation.js` de novo, rode `node scripts/build-activation.js`. O
       "Start on your hands and knees, with your hands under your shoulders and your knees under your hips.",
       "Reach one arm forward and stretch the opposite leg back until both are level with your body.",
       "Pause without letting your hips tilt, return slowly, and repeat on the other side."
+    ],
+    "pt": [
+      "Fique de quatro apoios, com as mãos embaixo dos ombros e os joelhos embaixo do quadril.",
+      "Estenda um braço à frente e a perna oposta para trás, até ficarem na altura do corpo.",
+      "Segure sem deixar o quadril girar, volte devagar e repita do outro lado."
     ]
   },
   "sourceId": null
@@ -360,13 +370,14 @@ Para gerar o `activation.js` de novo, rode `node scripts/build-activation.js`. O
 |---|---|
 | `id` | Nome único, também usado no arquivo da animação |
 | `name` | `en` e `pt` |
+| `description` | `en` e `pt`, uma ou duas frases |
 | `category` | `cardio`, `plyometrics`, `powerlifting`, `strength`, `stretching` |
 | `equipment` | `barbell`, `body only`, `cable`, `dumbbell`, `e-z curl bar`, `kettlebells`, `machine`, `other` |
 | `level` | `beginner`, `expert`, `intermediate` |
 | `mechanic` | `compound`, `isolation` |
 | `force` | `pull`, `push`, `static`, `null` |
 | `primaryMuscles`, `secondaryMuscles` | `abdominals`, `abductors`, `adductors`, `biceps`, `calves`, `chest`, `forearms`, `glutes`, `hamstrings`, `lats`, `lower back`, `middle back`, `quadriceps`, `shoulders`, `traps`, `triceps` |
-| `instructions` | Só em inglês (`en`), como lista de passos |
+| `instructions` | `en` e `pt`, como listas de passos. O português é mais curto, então as listas podem ter tamanhos diferentes |
 | `sourceId` | O id do exercício no free-exercise-db, ou `null` se o texto for nosso |
 
 ## Problemas comuns
@@ -406,7 +417,7 @@ npm test
 | Parte | Licença |
 |---|---|
 | Código | [MIT](LICENSE) |
-| Animações, imagens e nomes em português | [CC BY 4.0](LICENSE-MEDIA) |
+| Animações, imagens, descrições, e nomes e passos em português | [CC BY 4.0](LICENSE-MEDIA) |
 | Dados em inglês do [free-exercise-db](https://github.com/yuhonas/free-exercise-db) | Domínio público |
 | Corpos dos bonecos, feitos a partir dos [Human Base Meshes](https://www.blender.org/download/demo-files/) do Blender Studio | CC0 |
 

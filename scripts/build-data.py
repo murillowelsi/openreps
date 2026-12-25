@@ -9,8 +9,10 @@ own={'two-hand-kettlebell-swing':dict(name='Kettlebell Swing',category='strength
  'lying-leg-raise':dict(name='Lying Leg Raise',category='strength',equipment='body only',level='beginner',mechanic='isolation',force='pull',primaryMuscles=['abdominals'],secondaryMuscles=[],
  instructions=['Lie on your back on a mat with your legs straight and your arms at your sides.','Keeping your lower back pressed into the mat, raise your legs until they point at the ceiling.','Lower them slowly, stopping before your lower back lifts, and repeat.'])}
 own.update(json.load(open(H+'/own.json')))
+# our own texts: a short description in both languages and the steps in Portuguese
+T=json.load(open(H+'/texts.json'))
 out=[]
 for s,n in zip(S,N):
     x=own.get(s) or X[R[s]]
-    out.append(dict(id=s,name=dict(en=x['name'],pt=n),category=x['category'],equipment=x['equipment'],level=x['level'],mechanic=x['mechanic'],force=x['force'],primaryMuscles=x['primaryMuscles'],secondaryMuscles=x['secondaryMuscles'],instructions=dict(en=x['instructions']),sourceId=R.get(s)))
+    out.append(dict(id=s,name=dict(en=x['name'],pt=n),description=T[s]['description'],category=x['category'],equipment=x['equipment'],level=x['level'],mechanic=x['mechanic'],force=x['force'],primaryMuscles=x['primaryMuscles'],secondaryMuscles=x['secondaryMuscles'],instructions=dict(en=x['instructions'],pt=T[s]['stepsPt']),sourceId=R.get(s)))
 json.dump(out,open(H+'/../exercises.json','w'),ensure_ascii=False,indent=1); open(H+'/../data.js','w').write('export const exercises = '+json.dumps(out,ensure_ascii=False)+'\n'); print(len(out),'ok')
